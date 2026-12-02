@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Grant International · Concept</title>
+<meta name="description" content="Concept website for Grant International: design-led sourcing of accessories, bags, footwear and apparel from the Far East, with an agent desk for buyers and suppliers. Prepared by VIA Labs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<script type="module">
+  // WebMCP: the concept page itself is agent-readable.
+  const profile = {
+    company: 'Grant International Limited',
+    status: 'concept preview',
+    categories: ['accessories', 'bags', 'footwear', 'apparel'],
+    services: ['trend and design', 'development and sampling', 'sourcing and costing', 'compliance and QC', 'production and logistics'],
+    markets: ['United Kingdom'], founded: 1998, hq: 'Sale, Cheshire, UK',
+    sourcing_regions: ['Far East'],
+    agent_desk: 'coming soon, via VIA Labs'
+  };
+  if ('modelContext' in navigator && navigator.modelContext) {
+    navigator.modelContext.registerTool({
+      name: 'grant_capabilities',
+      description: 'Describe Grant International: categories, services, markets and how to brief the agent desk.',
+      inputSchema: { type: 'object', properties: {}, required: [] },
+      execute: async () => JSON.stringify(profile),
+      annotations: { readOnlyHint: true }
+    });
+  }
+</script>
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+:root {
+  --paper: #f6f2ea;
+  --paper-hi: #fbf9f4;
+  --bone: #ebe4d6;
+  --line: #d9d0bf;
+  --ink: #16140f;
+  --ink-2: #3b372f;
+  --stone: #857d6f;
+  --cinnabar: #c2412b;
+  --cinnabar-soft: rgba(194,65,43,.10);
+  --jade: #2f6b57;
+  --night: #121210;
+  --night-2: #1b1a17;
+  --night-line: #2c2a25;
+  --night-text: #ece6da;
+  --night-mid: #9a9284;
+  --serif: 'Fraunces', Georgia, serif;
+  --sans: 'Inter Tight', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
+  --max: 1240px;
+}
+body { background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+a { color: inherit; text-decoration: none; }
+img, svg { display: block; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 32px; }
+@media (max-width: 640px) { .wrap { padding: 0 16px; } }
+
+.eyebrow { font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--stone); display: inline-flex; align-items: center; gap: 10px; }
+.eyebrow::before { content: ''; width: 22px; height: 1px; background: currentColor; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 300; letter-spacing: -.02em; line-height: 1.04; }
+h2 { font-size: clamp(36px, 5vw, 64px); }
+h2 em, h1 em { font-style: italic; color: var(--cinnabar); }
+.lede { font-size: 19px; color: var(--ink-2); max-width: 620px; }
+section { padding: 120px 0; }
+@media (max-width: 760px) { section { padding: 80px 0; } }
+
+/* concept ribbon */
+.ribbon { background: var(--ink); color: var(--paper); font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-align: center; padding: 8px 16px; }
+.ribbon a { color: #f0a493; text-decoration: underline; text-underline-offset: 3px; }
+
+/* nav */
+nav.top { position: sticky; top: 0; z-index: 50; background: rgba(246,242,234,.86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+nav.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.mark { display: flex; flex-direction: column; line-height: 1; }
+.mark b { font-family: var(--serif); font-weight: 400; font-size: 26px; letter-spacing: .02em; }
+.mark span { font-family: var(--mono); font-size: 9.5px; letter-spacing: .42em; color: var(--stone); margin-top: 4px; }
+.navlinks { display: flex; gap: 30px; font-size: 14px; color: var(--ink-2); }
+.navlinks a:hover { color: var(--cinnabar); }
+.btn { display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 500; padding: 13px 22px; border-radius: 999px; border: 1px solid var(--ink); transition: all .2s; cursor: pointer; background: none; font-family: var(--sans); color: inherit; }
+.btn.solid { background: var(--ink); color: var(--paper); }
+.btn.solid:hover { background: var(--cinnabar); border-color: var(--cinnabar); }
+.btn.ghost:hover { background: var(--ink); color: var(--paper); }
+.btn .arr { transition: transform .2s; }
+.btn:hover .arr { transform: translateX(3px); }
+@media (max-width: 960px) { .navlinks { display: none; } }
+
+/* hero */
+.hero { padding: 88px 0 140px; position: relative; overflow: hidden; }
+.hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 64px; align-items: center; }
+.hero h1 { font-size: clamp(48px, 7.2vw, 104px); margin: 26px 0 30px; }
+.hero .lede { margin-bottom: 40px; }
+.hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+.hero-cats { display: flex; gap: 22px; margin-top: 56px; font-family: var(--mono); font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--stone); flex-wrap: wrap; }
+.hero-cats span::before { content: '◦ '; color: var(--cinnabar); }
+@media (max-width: 960px) { .hero-grid { grid-template-columns: 1fr; } }
+
+/* tech pack card */
+.pack { background: var(--paper-hi); border: 1px solid var(--line); border-radius: 18px; padding: 26px; position: relative; box-shadow: 0 30px 80px -40px rgba(40,30,10,.35); }
+.pack-head { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 11px; color: var(--stone); letter-spacing: .06em; border-bottom: 1px dashed var(--line); padding-bottom: 14px; }
+.pack-head b { color: var(--ink); font-weight: 500; }
+.pack-body { display: grid; grid-template-columns: 1fr 150px; gap: 18px; padding: 18px 0; }
+.pack-art { background: repeating-linear-gradient(0deg, transparent 0 23px, rgba(133,125,111,.12) 23px 24px), repeating-linear-gradient(90deg, transparent 0 23px, rgba(133,125,111,.12) 23px 24px); border-radius: 10px; aspect-ratio: 1.15; position: relative; }
+.pack-art svg { width: 100%; height: 100%; }
+.draw path, .draw line, .draw rect, .draw circle, .draw ellipse { stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 3.2s ease forwards; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+.specs { font-size: 12px; display: flex; flex-direction: column; gap: 10px; }
+.specs div { border-bottom: 1px solid var(--bone); padding-bottom: 8px; }
+.specs small { display: block; font-family: var(--mono); font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--stone); }
+.swatches { display: flex; gap: 6px; margin-top: 4px; }
+.swatches i { width: 18px; height: 18px; border-radius: 50%; border: 1px solid rgba(0,0,0,.1); }
+.stages { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; border-top: 1px dashed var(--line); padding-top: 16px; }
+.stage { font-family: var(--mono); font-size: 9.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--stone); }
+.stage .bar { height: 4px; border-radius: 4px; background: var(--bone); margin-bottom: 8px; overflow: hidden; position: relative; }
+.stage.done .bar { background: var(--ink); }
+.stage.live .bar::after { content: ''; position: absolute; inset: 0; width: 60%; background: var(--cinnabar); animation: pulse 2.4s ease-in-out infinite; }
+.stage.live { color: var(--cinnabar); }
+@keyframes pulse { 0%,100% { width: 30%; } 50% { width: 85%; } }
+.float-msg { position: absolute; left: -38px; bottom: -96px; background: var(--night); color: var(--night-text); border-radius: 14px; padding: 14px 16px; width: 290px; font-size: 13px; box-shadow: 0 24px 50px -20px rgba(0,0,0,.5); animation: rise 1s 1.4s both; }
+.float-msg .who { font-family: var(--mono); font-size: 10px; color: #f0a493; letter-spacing: .08em; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }
+.float-msg .who::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: #5fd39a; box-shadow: 0 0 0 3px rgba(95,211,154,.18); }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@media (max-width: 640px) { .pack-body { grid-template-columns: 1fr; } .float-msg { position: relative; left: 0; bottom: 0; margin-top: 16px; width: auto; } }
+
+/* stats */
+.stats { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 0; }
+.stats .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
+.stat { padding: 40px 28px; border-right: 1px solid var(--line); }
+.stat:last-child { border-right: 0; }
+.stat b { font-family: var(--serif); font-weight: 300; font-size: 54px; line-height: 1; display: block; letter-spacing: -.03em; }
+.stat b:not([data-count]) { font-size: 34px; padding-top: 12px; }
+.trusted { padding: 44px 0; border-bottom: 1px solid var(--line); }
+.trusted .wrap { display: flex; align-items: center; gap: 48px; flex-wrap: wrap; }
+.logos { display: flex; gap: 48px; flex-wrap: wrap; font-family: var(--serif); font-size: 24px; color: var(--ink-2); flex: 1; justify-content: space-between; }
+.logos span { opacity: .75; transition: opacity .2s; } .logos span:hover { opacity: 1; color: var(--cinnabar); }
+@media (max-width: 760px) { .logos { gap: 14px 28px; font-size: 19px; justify-content: flex-start; } }
+.stat b sup { font-size: 22px; color: var(--cinnabar); vertical-align: top; margin-left: 2px; }
+.stat span { font-size: 14px; color: var(--stone); display: block; margin-top: 10px; }
+@media (max-width: 760px) { .stat b:not([data-count]) { font-size: 24px; } .trusted .wrap { gap: 18px; } .stats .wrap { grid-template-columns: 1fr 1fr; } .stat:nth-child(2) { border-right: 0; } .stat:nth-child(-n+2) { border-bottom: 1px solid var(--line); } .stat b { font-size: 40px; } }
+
+/* categories */
+.sec-head { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: end; margin-bottom: 64px; }
+.sec-head h2 { margin-top: 18px; }
+@media (max-width: 860px) { .sec-head { grid-template-columns: 1fr; gap: 24px; } }
+.cats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+.cat { background: var(--paper-hi); padding: 28px 26px 30px; transition: background .3s; position: relative; }
+.cat:hover { background: #fff; }
+.cat .num { font-family: var(--mono); font-size: 11px; color: var(--stone); }
+.cat svg { width: 100%; height: 170px; margin: 18px 0 22px; }
+.cat svg * { transition: stroke .3s; }
+.cat:hover svg .accent { stroke: var(--cinnabar); }
+.cat h3 { font-size: 30px; margin-bottom: 10px; }
+.cat p { font-size: 14.5px; color: var(--ink-2); margin-bottom: 16px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tags span { font-size: 11.5px; border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; color: var(--ink-2); }
+@media (max-width: 1000px) { .cats { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .cats { grid-template-columns: 1fr; } }
+
+/* process */
+.process { background: var(--bone); }
+.steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; position: relative; }
+.steps::before { content: ''; position: absolute; top: 23px; left: 24px; right: 24px; height: 1px; background: var(--stone); opacity: .4; }
+.step { padding-right: 24px; position: relative; }
+.step .dot { width: 47px; height: 47px; border-radius: 50%; background: var(--paper-hi); border: 1px solid var(--stone); display: grid; place-items: center; font-family: var(--mono); font-size: 12px; margin-bottom: 26px; position: relative; z-index: 1; }
+.step:hover .dot { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.step h3 { font-size: 23px; margin-bottom: 10px; }
+.step p { font-size: 14px; color: var(--ink-2); }
+.step .agent-note { margin-top: 14px; font-family: var(--mono); font-size: 10.5px; color: var(--cinnabar); letter-spacing: .02em; line-height: 1.5; }
+@media (max-width: 960px) { .steps { grid-template-columns: 1fr; gap: 34px; } .steps::before { top: 0; bottom: 0; left: 23px; right: auto; width: 1px; height: auto; } .step { display: grid; grid-template-columns: 47px 1fr; column-gap: 22px; padding: 0; } .step .dot { margin: 0; grid-row: span 3; } }
+
+/* studio */
+.studio-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; align-items: center; }
+.board { display: grid; grid-template-columns: repeat(6, 1fr); grid-auto-rows: 70px; gap: 10px; }
+.tile { border-radius: 12px; position: relative; overflow: hidden; }
+.tile .lbl { position: absolute; left: 10px; bottom: 9px; font-family: var(--mono); font-size: 9.5px; letter-spacing: .08em; text-transform: uppercase; }
+.t1 { grid-column: span 3; grid-row: span 3; background: radial-gradient(120% 80% at 30% 20%, #d9b48a, #8a5a36 60%, #4a2f1d); }
+.t1::after { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(115deg, rgba(255,255,255,.05) 0 2px, transparent 2px 7px); }
+.t2 { grid-column: span 3; grid-row: span 2; background: linear-gradient(135deg, #2f6b57, #19382e); }
+.t2::after { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(0deg, rgba(255,255,255,.06) 0 1px, transparent 1px 4px), repeating-linear-gradient(90deg, rgba(255,255,255,.06) 0 1px, transparent 1px 4px); }
+.t3 { grid-column: span 2; grid-row: span 2; background: #c2412b; }
+.t3::after { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 50% 50%, rgba(255,255,255,.18) 1.5px, transparent 2px) 0 0/10px 10px; }
+.t4 { grid-column: span 1; grid-row: span 1; background: #e9dcc2; }
+.t5 { grid-column: span 1; grid-row: span 2; background: #16140f; }
+.t6 { grid-column: span 3; grid-row: span 1; background: var(--paper-hi); border: 1px solid var(--line); display: flex; align-items: center; gap: 8px; padding: 0 14px; }
+.t6 i { flex: 1; height: 34px; border-radius: 6px; }
+.t7 { grid-column: span 2; grid-row: span 1; background: #b9a68a; }
+.t1 .lbl, .t2 .lbl, .t3 .lbl, .t5 .lbl { color: rgba(255,255,255,.85); }
+.t4 .lbl, .t7 .lbl { color: rgba(0,0,0,.6); }
+.studio-list { margin-top: 36px; display: flex; flex-direction: column; }
+.studio-list div { display: grid; grid-template-columns: 40px 1fr; padding: 18px 0; border-top: 1px solid var(--line); }
+.studio-list div:last-child { border-bottom: 1px solid var(--line); }
+.studio-list b { font-family: var(--mono); font-weight: 400; font-size: 11px; color: var(--cinnabar); padding-top: 4px; }
+.studio-list h4 { font-family: var(--serif); font-weight: 400; font-size: 21px; }
+.studio-list p { font-size: 14px; color: var(--ink-2); }
+@media (max-width: 960px) { .studio-grid { grid-template-columns: 1fr; } .board { grid-auto-rows: 52px; } }
+
+/* network */
+.network { background: var(--paper-hi); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.map-wrap { display: grid; grid-template-columns: 1fr 320px; gap: 40px; align-items: stretch; }
+.map { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 16px; position: relative; }
+.map svg { width: 100%; height: auto; }
+.route { fill: none; stroke: var(--cinnabar); stroke-width: 1.2; stroke-dasharray: 4 6; animation: flow 18s linear infinite; }
+@keyframes flow { to { stroke-dashoffset: -400; } }
+.hub circle.pulse { fill: var(--cinnabar); opacity: .25; transform-origin: center; transform-box: fill-box; animation: ping 2.8s ease-out infinite; }
+@keyframes ping { 0% { transform: scale(.6); opacity: .5; } 100% { transform: scale(2.6); opacity: 0; } }
+.hub text { font-family: var(--mono); font-size: 10px; fill: var(--ink-2); letter-spacing: .06em; }
+.map-note { position: absolute; right: 18px; bottom: 14px; font-family: var(--mono); font-size: 9.5px; color: var(--stone); letter-spacing: .06em; }
+.hubs-list { display: flex; flex-direction: column; gap: 10px; }
+.hubrow { border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; background: var(--paper); cursor: default; transition: border-color .2s; }
+.hubrow:hover { border-color: var(--cinnabar); }
+.hubrow .r1 { display: flex; justify-content: space-between; align-items: baseline; }
+.hubrow h4 { font-family: var(--serif); font-weight: 400; font-size: 19px; }
+.hubrow small { font-family: var(--mono); font-size: 10px; color: var(--stone); letter-spacing: .06em; }
+.hubrow p { font-size: 13px; color: var(--ink-2); margin-top: 2px; }
+@media (max-width: 960px) { .map-wrap { grid-template-columns: 1fr; } }
+
+/* agent desk */
+.desk { background: var(--night); color: var(--night-text); position: relative; overflow: hidden; }
+.desk::before { content: ''; position: absolute; inset: 0; background: radial-gradient(60% 50% at 85% 0%, rgba(194,65,43,.18), transparent 70%), radial-gradient(50% 40% at 0% 100%, rgba(47,107,87,.18), transparent 70%); pointer-events: none; }
+.desk .wrap { position: relative; }
+.desk .eyebrow { color: var(--night-mid); }
+.desk h2 em { color: #f0866f; }
+.desk .lede { color: var(--night-mid); }
+.desk-tabs { display: inline-flex; border: 1px solid var(--night-line); border-radius: 999px; padding: 4px; margin: 48px 0 22px; background: var(--night-2); flex-wrap: wrap; }
+.desk-tabs button { background: none; border: 0; color: var(--night-mid); font-family: var(--sans); font-size: 14px; padding: 10px 20px; border-radius: 999px; cursor: pointer; transition: all .2s; }
+.desk-tabs button.on { background: var(--night-text); color: var(--night); }
+.console { display: grid; grid-template-columns: 1.25fr 1fr; gap: 1px; background: var(--night-line); border: 1px solid var(--night-line); border-radius: 18px; overflow: hidden; min-height: 560px; }
+.pane { background: var(--night-2); display: flex; flex-direction: column; min-width: 0; }
+.pane-head { display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; border-bottom: 1px solid var(--night-line); font-family: var(--mono); font-size: 11px; color: var(--night-mid); letter-spacing: .06em; }
+.pane-head .live { color: #5fd39a; display: flex; align-items: center; gap: 7px; }
+.pane-head .live::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: #5fd39a; }
+.replay { background: none; border: 1px solid var(--night-line); color: var(--night-mid); font-family: var(--mono); font-size: 10.5px; padding: 5px 10px; border-radius: 6px; cursor: pointer; }
+.replay:hover { color: var(--night-text); border-color: var(--night-mid); }
+.chat { flex: 1; padding: 22px 20px; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; max-height: 560px; }
+.msg { max-width: 88%; animation: rise .4s both; }
+.msg .who { font-family: var(--mono); font-size: 10px; letter-spacing: .08em; color: var(--night-mid); margin-bottom: 5px; }
+.msg .bubble { padding: 12px 15px; border-radius: 14px; font-size: 14px; line-height: 1.55; }
+.msg.them { align-self: flex-start; }
+.msg.them .bubble { background: #26241f; border-top-left-radius: 4px; }
+.msg.us { align-self: flex-end; }
+.msg.us .who { text-align: right; color: #f0a493; }
+.msg.us .bubble { background: #3a1c15; border: 1px solid #5a2a1f; border-top-right-radius: 4px; }
+.msg .bubble table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 12.5px; }
+.msg .bubble td, .msg .bubble th { padding: 6px 6px; border-top: 1px solid rgba(255,255,255,.08); text-align: left; }
+.msg .bubble th { font-family: var(--mono); font-weight: 400; font-size: 10px; color: var(--night-mid); letter-spacing: .06em; }
+.msg .bubble .pick { color: #5fd39a; }
+.typing { display: inline-flex; gap: 4px; padding: 14px 16px; background: #26241f; border-radius: 14px; align-self: flex-start; }
+.typing.us { align-self: flex-end; background: #3a1c15; }
+.typing i { width: 6px; height: 6px; border-radius: 50%; background: var(--night-mid); animation: blink 1s infinite; }
+.typing i:nth-child(2) { animation-delay: .15s; } .typing i:nth-child(3) { animation-delay: .3s; }
+@keyframes blink { 0%,100% { opacity: .25; } 50% { opacity: 1; } }
+.trace { flex: 1; padding: 18px 20px; font-family: var(--mono); font-size: 11.5px; line-height: 1.6; overflow-y: auto; max-height: 560px; display: flex; flex-direction: column; gap: 12px; }
+.call { border-left: 2px solid var(--night-line); padding-left: 12px; animation: rise .35s both; }
+.call .fn { color: #f0a493; }
+.call .fn::before { content: '→ '; color: var(--night-mid); }
+.call .args { color: var(--night-mid); white-space: pre-wrap; word-break: break-word; }
+.call .res { color: #5fd39a; margin-top: 3px; white-space: pre-wrap; word-break: break-word; }
+.call .res::before { content: '← '; color: var(--night-mid); }
+.call.sys { border-color: #2f6b57; }
+.call.sys .fn { color: #8fd1b6; }
+.desk-foot { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--night-line); border: 1px solid var(--night-line); border-radius: 18px; overflow: hidden; margin-top: 22px; }
+.desk-foot div { background: var(--night-2); padding: 24px 22px; }
+.desk-foot b { font-family: var(--serif); font-weight: 300; font-size: 38px; display: block; color: var(--night-text); line-height: 1; }
+.desk-foot span { font-size: 13.5px; color: var(--night-mid); display: block; margin-top: 8px; }
+@media (max-width: 960px) { .console { grid-template-columns: 1fr; } .trace { max-height: 300px; } .desk-foot { grid-template-columns: 1fr; } }
+
+/* VIA stack */
+.stack-diagram { border: 1px solid var(--line); border-radius: 18px; background: var(--paper-hi); padding: 36px; display: grid; grid-template-columns: 1fr 1.3fr 1fr; gap: 24px; align-items: center; }
+.party { display: flex; flex-direction: column; gap: 10px; }
+.party h4 { font-family: var(--mono); font-weight: 400; font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--stone); margin-bottom: 4px; }
+.chip { border: 1px solid var(--line); border-radius: 10px; padding: 11px 14px; font-size: 14px; background: var(--paper); display: flex; align-items: center; gap: 10px; }
+.chip i { width: 8px; height: 8px; border-radius: 50%; background: var(--jade); flex: none; }
+.party.right .chip i { background: var(--cinnabar); }
+.core { background: var(--ink); color: var(--paper); border-radius: 16px; padding: 26px; position: relative; }
+.core h3 { font-size: 30px; margin-bottom: 4px; }
+.core > p { font-size: 13.5px; color: #b8b0a2; margin-bottom: 18px; }
+.core-layers { display: flex; flex-direction: column; gap: 8px; }
+.layer { border: 1px solid #34312a; border-radius: 10px; padding: 10px 14px; display: flex; justify-content: space-between; gap: 12px; font-size: 13.5px; }
+.layer code { font-family: var(--mono); font-size: 11px; color: #f0a493; white-space: nowrap; }
+.via-tag { position: absolute; top: -12px; right: 20px; background: var(--cinnabar); color: #fff; font-family: var(--mono); font-size: 10px; letter-spacing: .12em; padding: 5px 10px; border-radius: 999px; }
+.flow-arrows { font-family: var(--mono); color: var(--stone); font-size: 12px; text-align: center; display: none; }
+@media (max-width: 960px) { .stack-diagram { grid-template-columns: 1fr; padding: 20px; } .layer { flex-direction: column; gap: 2px; } }
+.benefits { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 56px; }
+.benefit h4 { font-family: var(--serif); font-weight: 400; font-size: 24px; margin: 14px 0 8px; }
+.benefit p { font-size: 14.5px; color: var(--ink-2); }
+.benefit .ic { width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%; display: grid; place-items: center; font-family: var(--mono); font-size: 12px; color: var(--cinnabar); }
+@media (max-width: 860px) { .benefits { grid-template-columns: 1fr; } }
+
+/* responsibility */
+.resp { background: var(--bone); }
+.resp-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 48px; }
+.resp-card { background: var(--paper-hi); border-radius: 14px; padding: 24px; border: 1px solid var(--line); }
+.resp-card small { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--jade); }
+.resp-card h4 { font-family: var(--serif); font-weight: 400; font-size: 22px; margin: 10px 0 8px; }
+.resp-card p { font-size: 14px; color: var(--ink-2); }
+@media (max-width: 960px) { .resp-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .resp-grid { grid-template-columns: 1fr; } }
+
+/* contact */
+.contact { text-align: center; }
+.contact h2 { font-size: clamp(42px, 6.4vw, 92px); max-width: 980px; margin: 22px auto 28px; }
+.contact .lede { margin: 0 auto 40px; }
+.contact .hero-ctas { justify-content: center; }
+.brief-box { max-width: 720px; margin: 48px auto 0; display: flex; gap: 8px; background: var(--paper-hi); border: 1px solid var(--line); border-radius: 999px; padding: 6px 6px 6px 22px; align-items: center; }
+.brief-box input { flex: 1; border: 0; background: none; font-family: var(--sans); font-size: 15px; color: var(--ink); outline: none; min-width: 0; }
+.brief-hint { font-family: var(--mono); font-size: 10.5px; color: var(--stone); margin-top: 12px; letter-spacing: .04em; }
+
+footer { background: var(--night); color: var(--night-mid); padding: 64px 0 36px; font-size: 13.5px; }
+.foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; padding-bottom: 48px; border-bottom: 1px solid var(--night-line); }
+footer .mark b { color: var(--night-text); }
+footer h5 { font-family: var(--mono); font-weight: 400; font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--night-text); margin-bottom: 14px; }
+footer ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+footer a:hover { color: var(--night-text); }
+.foot-bottom { display: flex; justify-content: space-between; gap: 16px; padding-top: 26px; font-family: var(--mono); font-size: 11px; flex-wrap: wrap; }
+.foot-bottom a { color: #f0a493; }
+@media (max-width: 760px) { .foot-grid { grid-template-columns: 1fr 1fr; } }
+
+.reveal { opacity: 0; transform: translateY(22px); transition: opacity .9s ease, transform .9s ease; }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: none; } .draw * { stroke-dashoffset: 0 !important; } }
+</style>
+</head>
+<body>
+
+<div class="ribbon">CONCEPT PREVIEW · prepared for Grant International by <a href="https://www.getvia.xyz" target="_blank" rel="noopener">VIA Labs</a> · figures and imagery are illustrative</div>
+
+<nav class="top">
+  <div class="wrap">
+    <a href="#" class="mark"><b>Grant</b><span>INTERNATIONAL</span></a>
+    <div class="navlinks">
+      <a href="#categories">Categories</a>
+      <a href="#process">How we work</a>
+      <a href="#studio">Design studio</a>
+      <a href="#network">Supply network</a>
+      <a href="#desk">Agent desk</a>
+    </div>
+    <a href="#contact" class="btn solid">Start a brief <span class="arr">→</span></a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Design-led sourcing · UK × Far East</span>
+      <h1>From sketch<br>to <em>shelf.</em></h1>
+      <p class="lede">Since 1998, Grant International has designed and sourced accessories, bags, footwear and apparel for Britain's best-known fashion names. Our own studio, specialist factories across the Far East, and one team accountable from first sketch to final delivery.</p>
+      <div class="hero-ctas">
+        <a href="#desk" class="btn solid">See the agent desk <span class="arr">→</span></a>
+        <a href="#categories" class="btn ghost">What we make</a>
+      </div>
+      <div class="hero-cats"><span>Accessories</span><span>Bags</span><span>Footwear</span><span>Apparel</span></div>
+    </div>
+
+    <div class="pack">
+      <div class="pack-head"><span>TECH PACK · <b>GI-AW27-B014</b></span><span>REV 03</span></div>
+      <div class="pack-body">
+        <div class="pack-art">
+          <svg viewBox="0 0 300 260" fill="none" stroke="#16140f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" class="draw">
+            <path d="M70 100 Q72 90 82 90 L218 90 Q228 90 230 100 L246 214 Q247 226 234 226 L66 226 Q53 226 54 214 Z"/>
+            <path d="M112 90 Q112 38 150 38 Q188 38 188 90"/>
+            <path d="M124 90 Q124 52 150 52 Q176 52 176 90"/>
+            <path d="M74 104 L226 104" stroke-dasharray="3 4"/>
+            <path d="M84 120 L216 120 L222 168 Q150 186 78 168 Z"/>
+            <rect x="140" y="160" width="20" height="14" rx="2" stroke="#c2412b"/>
+            <path d="M64 212 L236 212" stroke-dasharray="3 4"/>
+            <line x1="54" y1="244" x2="246" y2="244" stroke="#c2412b" stroke-width="1"/>
+            <line x1="54" y1="238" x2="54" y2="250" stroke="#c2412b" stroke-width="1"/>
+            <line x1="246" y1="238" x2="246" y2="250" stroke="#c2412b" stroke-width="1"/>
+            <line x1="268" y1="90" x2="268" y2="226" stroke="#c2412b" stroke-width="1"/>
+            <line x1="262" y1="90" x2="274" y2="90" stroke="#c2412b" stroke-width="1"/>
+            <line x1="262" y1="226" x2="274" y2="226" stroke="#c2412b" stroke-width="1"/>
+          </svg>
+          <span style="position:absolute;left:50%;bottom:4px;transform:translateX(-50%);font-family:var(--mono);font-size:9.5px;color:var(--cinnabar)">W 34 CM</span>
+          <span style="position:absolute;right:2px;top:52%;font-family:var(--mono);font-size:9.5px;color:var(--cinnabar);writing-mode:vertical-rl">H 26 CM</span>
+        </div>
+        <div class="specs">
+          <div><small>Style</small>Structured tote, magnetic flap</div>
+          <div><small>Material</small>Recycled PU, GRS certified</div>
+          <div><small>Colourways</small><span class="swatches"><i style="background:#16140f"></i><i style="background:#8a5a36"></i><i style="background:#2f6b57"></i><i style="background:#e9dcc2"></i></span></div>
+          <div><small>Order</small>3,000 units · 4 colours</div>
+          <div><small>Delivery</small>Felixstowe · Wk 32</div>
+        </div>
+      </div>
+      <div class="stages">
+        <div class="stage done"><div class="bar"></div>Design</div>
+        <div class="stage done"><div class="bar"></div>Sample</div>
+        <div class="stage done"><div class="bar"></div>Costing</div>
+        <div class="stage live"><div class="bar"></div>Production</div>
+        <div class="stage"><div class="bar"></div>Shipping</div>
+      </div>
+      <div class="float-msg">
+        <div class="who">GRANT AGENT · 09:42 HKT</div>
+        Bulk fabric passed lab test. Production 62% complete, on track for vessel cut-off 14 July. QC report attached.
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stat"><b data-count="1998">0</b><span>Designing and sourcing since</span></div>
+    <div class="stat"><b data-count="4">0</b><span>Core categories, one team</span></div>
+    <div class="stat"><b>In-house</b><span>Design, CAD and sampling</span></div>
+    <div class="stat"><b>Right <em style="color:var(--cinnabar)">first</em> time</b><span>Factories prepared before production</span></div>
+  </div>
+</section>
+
+<section class="trusted">
+  <div class="wrap">
+    <span class="eyebrow">Trusted by</span>
+    <div class="logos"><span>Barbour</span><span>Lyle &amp; Scott</span><span>Ted Baker</span><span>Pretty Green</span><span>AFC Asian Cup 2019</span></div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section id="categories">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">What we make</span>
+        <h2>Four categories.<br><em>One</em> point of accountability.</h2>
+      </div>
+      <p class="lede">Buyers come to us for a single category and stay for the range. Shared materials knowledge, shared factories and a shared critical path mean a bag, a shoe and a jacket can land in store together, colour matched and on time.</p>
+    </div>
+
+    <div class="cats reveal">
+      <article class="cat">
+        <span class="num">01</span>
+        <svg viewBox="0 0 200 170" fill="none" stroke="#16140f" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M40 110 Q40 56 100 52 Q160 56 160 110 Z"/>
+          <path d="M100 52 L100 110 M70 60 Q78 84 76 110 M130 60 Q122 84 124 110" stroke-dasharray="3 4"/>
+          <path class="accent" d="M40 110 Q100 100 160 110 Q186 114 192 126 Q140 118 100 120 Q60 120 40 110 Z"/>
+          <circle cx="100" cy="50" r="3"/>
+          <path class="accent" d="M18 150 Q40 140 62 150 T106 150" />
+          <rect x="128" y="138" width="44" height="22" rx="4"/><circle cx="150" cy="149" r="4" class="accent"/>
+        </svg>
+        <h3>Accessories</h3>
+        <p>Headwear, scarves, belts, small leather goods, hair and jewellery, built to sit alongside the core range.</p>
+        <div class="tags"><span>Headwear</span><span>SLG</span><span>Belts</span><span>Cold weather</span></div>
+      </article>
+      <article class="cat">
+        <span class="num">02</span>
+        <svg viewBox="0 0 200 170" fill="none" stroke="#16140f" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M44 70 Q45 62 54 62 L146 62 Q155 62 156 70 L166 148 Q167 156 158 156 L42 156 Q33 156 34 148 Z"/>
+          <path d="M74 62 Q74 24 100 24 Q126 24 126 62"/>
+          <path d="M84 62 Q84 36 100 36 Q116 36 116 62"/>
+          <path class="accent" d="M52 78 L148 78 L152 112 Q100 126 48 112 Z"/>
+          <rect x="93" y="106" width="14" height="10" rx="2" class="accent"/>
+          <path d="M40 146 L160 146" stroke-dasharray="3 4"/>
+        </svg>
+        <h3>Bags</h3>
+        <p>Totes, crossbody, backpacks and travel. Structured and soft builds in leather, PU, nylon and recycled textiles.</p>
+        <div class="tags"><span>Handbags</span><span>Backpacks</span><span>Travel</span><span>Kids</span></div>
+      </article>
+      <article class="cat">
+        <span class="num">03</span>
+        <svg viewBox="0 0 200 170" fill="none" stroke="#16140f" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 118 L22 100 Q24 88 38 84 L72 74 Q86 56 100 54 L116 54 Q122 70 138 78 L164 88 Q182 94 182 108 L182 118 Q182 126 172 126 L32 126 Q22 126 22 118 Z"/>
+          <path class="accent" d="M22 112 L182 112"/>
+          <path d="M84 70 L96 80 M92 64 L104 74 M100 58 L112 68" class="accent"/>
+          <path d="M26 104 Q60 96 100 98 Q140 100 178 104" stroke-dasharray="3 4"/>
+          <path d="M100 54 Q96 40 108 38 L118 40 Q122 46 116 54"/>
+        </svg>
+        <h3>Footwear</h3>
+        <p>Casual, fashion, slippers and seasonal. Lasts, soles and materials developed with specialist footwear factories.</p>
+        <div class="tags"><span>Trainers</span><span>Sandals</span><span>Slippers</span><span>Boots</span></div>
+      </article>
+      <article class="cat">
+        <span class="num">04</span>
+        <svg viewBox="0 0 200 170" fill="none" stroke="#16140f" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M74 22 L52 30 L28 60 L44 76 L58 64 L58 152 L142 152 L142 64 L156 76 L172 60 L148 30 L126 22 Q100 40 74 22 Z"/>
+          <path class="accent" d="M100 36 L100 152"/>
+          <path d="M74 22 Q86 46 100 36 Q114 46 126 22"/>
+          <path d="M66 110 L88 110 L88 132 L66 132 Z M112 110 L134 110 L134 132 L112 132 Z" stroke-dasharray="3 4"/>
+          <path d="M58 144 L142 144" stroke-dasharray="3 4"/>
+        </svg>
+        <h3>Apparel</h3>
+        <p>Outerwear, knitwear, jersey and loungewear. Fit, fabric and wash development handled by our own technical team.</p>
+        <div class="tags"><span>Outerwear</span><span>Knitwear</span><span>Jersey</span><span>Lounge</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">How we work</span>
+        <h2>One critical path,<br><em>fully visible.</em></h2>
+      </div>
+      <p class="lede">Every stage below already happens at Grant. The difference is that each one now reports itself, so buyers see status without chasing it and factories get answers without waiting a time zone.</p>
+    </div>
+    <div class="steps reveal">
+      <div class="step"><div class="dot">01</div><h3>Trend &amp; design</h3><p>Seasonal direction, range plans and CAD from our in-house studio, built to each customer's brand and price architecture.</p><div class="agent-note">agent: drafts range options from the buyer's brief and past sell-through</div></div>
+      <div class="step"><div class="dot">02</div><h3>Development</h3><p>Tech packs, materials, trims and samples. Fit and wear testing before anything is committed.</p><div class="agent-note">agent: tracks sample rounds and comments across every party</div></div>
+      <div class="step"><div class="dot">03</div><h3>Sourcing &amp; costing</h3><p>The right factory for each product, with open costings, MOQ options and lead times on the table.</p><div class="agent-note">agent: requests factory quotes in parallel, returns a costed comparison</div></div>
+      <div class="step"><div class="dot">04</div><h3>Compliance &amp; QC</h3><p>Ethical audits, product safety and lab testing, with inline and final inspections by our own QC team.</p><div class="agent-note">agent: checks certificates and test reports before PO release</div></div>
+      <div class="step"><div class="dot">05</div><h3>Production &amp; delivery</h3><p>Critical path management to vessel or air, FOB or landed, with proactive updates at every milestone.</p><div class="agent-note">agent: pushes milestone updates straight into the buyer's systems</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- STUDIO -->
+<section id="studio">
+  <div class="wrap studio-grid">
+    <div class="board reveal">
+      <div class="tile t1"><span class="lbl">AW27 · Saddle grain</span></div>
+      <div class="tile t2"><span class="lbl">Ripstop · Forest</span></div>
+      <div class="tile t3"><span class="lbl">Cinnabar</span></div>
+      <div class="tile t4"><span class="lbl">Oat</span></div>
+      <div class="tile t5"><span class="lbl">Ink</span></div>
+      <div class="tile t7"><span class="lbl">Suede · Taupe</span></div>
+      <div class="tile t6"><i style="background:#16140f"></i><i style="background:#8a5a36"></i><i style="background:#2f6b57"></i><i style="background:#c2412b"></i><i style="background:#e9dcc2"></i><i style="background:#b9a68a"></i></div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Design studio</span>
+      <h2 style="margin-top:18px">Our own designers.<br><em>Your</em> brand language.</h2>
+      <p class="lede" style="margin-top:24px">The studio works as an extension of each customer's buying and design team, turning trend direction into commercial ranges that hit price, margin and delivery.</p>
+      <div class="studio-list">
+        <div><b>A</b><span><h4>Trend to range</h4><p>Seasonal concepts, moodboards and colour stories edited to each retailer's customer.</p></span></div>
+        <div><b>B</b><span><h4>CAD and tech packs</h4><p>Production-ready specifications, so factories quote once and sample right first time.</p></span></div>
+        <div><b>C</b><span><h4>Materials library</h4><p>Leathers, PU, textiles, trims and recycled alternatives, sourced and tested at origin.</p></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NETWORK -->
+<section class="network" id="network">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Supply network</span>
+        <h2>A Cheshire studio.<br><em>Far East</em> factory floors.</h2>
+      </div>
+      <p class="lede">Design and account management in the UK, close to the customers who buy. Production with specialist partners across Asia, each matched to the product and prepared by Grant before a single unit is cut.</p>
+    </div>
+    <div class="map-wrap reveal">
+      <div class="map">
+        <svg viewBox="0 0 760 420" aria-label="Schematic map of Grant International routes from the UK to Far East sourcing hubs">
+          <defs>
+            <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#d9d0bf"/></pattern>
+          </defs>
+          <rect width="760" height="420" fill="url(#dots)" opacity=".8"/>
+          <path class="route" d="M90 110 C 260 20, 520 40, 640 190"/>
+          <path class="route" d="M90 110 C 260 40, 500 80, 600 215"/>
+          <path class="route" d="M90 110 C 260 60, 480 120, 660 150"/>
+          <path class="route" d="M90 110 C 240 120, 440 230, 560 270"/>
+          <path class="route" d="M90 110 C 240 140, 420 260, 535 300"/>
+          <path class="route" d="M90 110 C 220 180, 360 250, 450 240"/>
+          <path class="route" d="M90 110 C 200 200, 330 270, 395 260"/>
+          <g class="hub"><circle class="pulse" cx="90" cy="110" r="9"/><circle cx="90" cy="110" r="5" fill="#16140f"/><text x="58" y="92">CHESHIRE, UK</text></g>
+          <g class="hub"><circle class="pulse" cx="640" cy="190" r="8"/><circle cx="640" cy="190" r="4.5" fill="#c2412b"/><text x="654" y="194">HONG KONG</text></g>
+          <g class="hub"><circle cx="600" cy="215" r="4" fill="#16140f"/><text x="560" y="236">GUANGDONG</text></g>
+          <g class="hub"><circle cx="660" cy="150" r="4" fill="#16140f"/><text x="672" y="154">ZHEJIANG</text></g>
+          <g class="hub"><circle cx="560" cy="270" r="4" fill="#16140f"/><text x="574" y="274">VIETNAM</text></g>
+          <g class="hub"><circle cx="535" cy="300" r="4" fill="#16140f"/><text x="549" y="316">CAMBODIA</text></g>
+          <g class="hub"><circle cx="450" cy="240" r="4" fill="#16140f"/><text x="416" y="226">BANGLADESH</text></g>
+          <g class="hub"><circle cx="395" cy="260" r="4" fill="#16140f"/><text x="352" y="282">INDIA</text></g>
+        </svg>
+        <span class="map-note">SCHEMATIC · REGIONS ILLUSTRATIVE, TO CONFIRM</span>
+      </div>
+      <div class="hubs-list">
+        <div class="hubrow"><div class="r1"><h4>Sale, Cheshire</h4><small>HQ · DESIGN</small></div><p>Design studio, account management and range building alongside customer teams.</p></div>
+        <div class="hubrow"><div class="r1"><h4>Hong Kong</h4><small>TRADE GATEWAY</small></div><p>Costing, development and shipping hub for the region.</p></div>
+        <div class="hubrow"><div class="r1"><h4>China</h4><small>BAGS · FOOTWEAR · ACC</small></div><p>Deep specialist base for structured product and trims.</p></div>
+        <div class="hubrow"><div class="r1"><h4>South &amp; South-East Asia</h4><small>APPAREL · FOOTWEAR</small></div><p>Diversified capacity and duty-efficient routes into the UK.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AGENT DESK -->
+<section class="desk" id="desk">
+  <div class="wrap">
+    <div class="sec-head reveal" style="margin-bottom:0">
+      <div>
+        <span class="eyebrow">The agent desk · coming next</span>
+        <h2>Your buyers' agents.<br>Our factories' agents.<br><em>Grant in the middle.</em></h2>
+      </div>
+      <p class="lede">Retailers are starting to brief, compare and follow up through AI agents. Grant's agent desk answers them in seconds with real costings, capacity and status, and works the factory side in parallel. People stay in charge of every decision; the waiting disappears.</p>
+    </div>
+
+    <div class="desk-tabs" role="tablist">
+      <button class="on" data-scn="buyer" role="tab">Retail buyer briefs a range</button>
+      <button data-scn="factory" role="tab">Factories quote in parallel</button>
+      <button data-scn="status" role="tab">Order status, any hour</button>
+    </div>
+
+    <div class="console">
+      <div class="pane">
+        <div class="pane-head"><span id="chat-title">CONVERSATION</span><span style="display:flex;gap:12px;align-items:center"><span class="live">LIVE DEMO</span><button class="replay" id="replay">↻ replay</button></span></div>
+        <div class="chat" id="chat"></div>
+      </div>
+      <div class="pane">
+        <div class="pane-head"><span>WHAT THE AGENT IS DOING</span><span>MCP · VIA</span></div>
+        <div class="trace" id="trace"></div>
+      </div>
+    </div>
+
+    <div class="desk-foot">
+      <div><b>Minutes</b><span>from a buyer's brief to a costed, factory-backed range option, instead of days of email.</span></div>
+      <div><b>24 / 7</b><span>status answers across UK and Asia time zones, without a merchandiser chasing anyone.</span></div>
+      <div><b>One record</b><span>every quote, sample comment and approval kept in one place both sides can trust.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- VIA STACK -->
+<section id="via">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Built on VIA</span>
+        <h2>The rails for<br><em>agent-to-agent</em> trade.</h2>
+      </div>
+      <p class="lede">The agent desk runs on VIA, the agentic commerce infrastructure from VIA Labs. Grant keeps its relationships and its judgement. VIA supplies the identity, negotiation and settlement layer that lets agents on every side transact safely.</p>
+    </div>
+
+    <div class="stack-diagram reveal">
+      <div class="party">
+        <h4>Customers</h4>
+        <div class="chip"><i></i>Retail buying agents</div>
+        <div class="chip"><i></i>Brand design teams</div>
+        <div class="chip"><i></i>ERP / PLM systems</div>
+        <div class="chip"><i></i>Grant website &amp; portal</div>
+      </div>
+      <div class="core">
+        <span class="via-tag">POWERED BY VIA</span>
+        <h3>Grant agent desk</h3>
+        <p>One MCP endpoint for buyers, one for suppliers.</p>
+        <div class="core-layers">
+          <div class="layer"><span>Capabilities &amp; catalogue</span><code>get_offering_schema</code></div>
+          <div class="layer"><span>Briefs &amp; quotes</span><code>request_quote</code></div>
+          <div class="layer"><span>Negotiation</span><code>counter_quote · negotiate</code></div>
+          <div class="layer"><span>Orders &amp; settlement</span><code>accept_offer</code></div>
+          <div class="layer"><span>Verified identity</span><code>ERC-8004</code></div>
+        </div>
+      </div>
+      <div class="party right">
+        <h4>Suppliers</h4>
+        <div class="chip"><i></i>Factory agents</div>
+        <div class="chip"><i></i>Material &amp; trim mills</div>
+        <div class="chip"><i></i>Test labs &amp; auditors</div>
+        <div class="chip"><i></i>Freight &amp; logistics</div>
+      </div>
+    </div>
+
+    <div class="benefits reveal">
+      <div class="benefit"><div class="ic">01</div><h4>Faster to quote</h4><p>Briefs turn into costed options while the buyer is still in the meeting. Speed wins the range review.</p></div>
+      <div class="benefit"><div class="ic">02</div><h4>Leaner to run</h4><p>Merchandisers stop copying data between inboxes and spreadsheets and spend time on product and relationships.</p></div>
+      <div class="benefit"><div class="ic">03</div><h4>Ready for what's next</h4><p>As UK retailers move their own buying onto agents, Grant is already the supplier they can plug straight into.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESPONSIBILITY -->
+<section class="resp">
+  <div class="wrap">
+    <div class="reveal" style="max-width:760px">
+      <span class="eyebrow">Responsible sourcing</span>
+      <h2 style="margin-top:18px">Made right, <em>and provably so.</em></h2>
+      <p class="lede" style="margin-top:22px">Ethical standards are part of the spec, not an afterthought. Agents make the evidence instant: every certificate, audit and test report attached to the style it belongs to.</p>
+    </div>
+    <div class="resp-grid reveal">
+      <div class="resp-card"><small>Audits</small><h4>Ethical trade</h4><p>Factories audited to recognised social compliance standards, with corrective actions tracked to close.</p></div>
+      <div class="resp-card"><small>Materials</small><h4>Lower impact</h4><p>Recycled and certified materials offered as standard options at the costing stage.</p></div>
+      <div class="resp-card"><small>Safety</small><h4>Product testing</h4><p>Lab testing to UK and EU requirements before shipment, reports held per style and batch.</p></div>
+      <div class="resp-card"><small>Traceability</small><h4>Known origin</h4><p>Factory and key material origin recorded for every order, ready for customer and regulator requests.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap reveal">
+    <span class="eyebrow">Work with Grant</span>
+    <h2>Design is what to make.<br><em>Manufacture is how.</em></h2>
+    <p class="lede">Grant has done both for UK fashion since 1998. Talk to the team, or let your agent talk to ours.</p>
+    <div class="hero-ctas">
+      <a href="#" class="btn solid" onclick="return false">Contact the team <span class="arr">→</span></a>
+      <a href="#desk" class="btn ghost">Connect an agent</a>
+    </div>
+    <form class="brief-box" id="briefForm">
+      <input type="text" id="briefInput" placeholder="e.g. 5,000 kids backpacks, recycled poly, landed UK by September" aria-label="Describe your brief">
+      <button class="btn solid" type="submit">Brief the agent <span class="arr">→</span></button>
+    </form>
+    <div class="brief-hint">Demo only: your brief replays in the agent desk above.</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a href="#" class="mark"><b>Grant</b><span>INTERNATIONAL</span></a><p style="margin-top:18px;max-width:300px">Design-led sourcing of accessories, bags, footwear and apparel for UK retail.</p></div>
+      <div><h5>Company</h5><ul><li><a href="#process">How we work</a></li><li><a href="#studio">Design studio</a></li><li><a href="#network">Supply network</a></li></ul></div>
+      <div><h5>Categories</h5><ul><li><a href="#categories">Accessories</a></li><li><a href="#categories">Bags</a></li><li><a href="#categories">Footwear</a></li><li><a href="#categories">Apparel</a></li></ul></div>
+      <div><h5>Agents</h5><ul><li><a href="#desk">Agent desk</a></li><li><a href="#via">Built on VIA</a></li><li><a href="https://www.getvia.xyz" target="_blank" rel="noopener">getvia.xyz</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>Grant International (UK) Limited · Sale, Cheshire · concept site</span><span>Concept and build by <a href="https://www.getvia.xyz" target="_blank" rel="noopener">VIA Labs</a> · hosted at <a href="/">richard-hobbs.com</a></span></div>
+  </div>
+</footer>
+
+<script>
+// reveal on scroll
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// counters
+const cio = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const el = e.target, end = +el.dataset.count, sup = el.querySelector('sup');
+  const supHTML = sup ? sup.outerHTML : '';
+  const t0 = performance.now();
+  const tick = t => { const p = Math.min((t - t0) / 1400, 1); el.innerHTML = Math.round(end * (1 - Math.pow(1 - p, 3))) + supHTML; if (p < 1) requestAnimationFrame(tick); };
+  requestAnimationFrame(tick); cio.unobserve(el);
+}), { threshold: .5 });
+document.querySelectorAll('[data-count]').forEach(el => cio.observe(el));
+
+// agent desk scenarios
+const SCN = {
+  buyer: {
+    title: 'BUYER AGENT ↔ GRANT AGENT',
+    steps: [
+      { who: 'them', name: 'BUYING AGENT · UK HIGH STREET RETAILER', text: 'Brief for AW27 womenswear accessories: structured tote, 4 colourways, 3,000 units. Recycled material preferred. Target £8.50 FOB, landed Felixstowe by week 32. What can you do?' },
+      { trace: { fn: 'get_buyer_context', args: '{ account: "retailer-uk-014", season: "AW27" }', res: 'price architecture, last 3 seasons sell-through, approved factories' } },
+      { trace: { fn: 'studio.match_designs', args: '{ category: "bags", style: "structured tote", trend: "AW27 heritage" }', res: '3 in-house designs matched · tech packs ready' } },
+      { trace: { fn: 'request_quote × 3 factories', args: '{ style: "GI-AW27-B014", qty: 3000, material: "recycled PU (GRS)" }', res: '3 quotes returned in 41s' } },
+      { trace: { fn: 'compliance.check', args: '{ factories: [F-218, F-097, F-341] }', res: 'all audits current · F-341 test report due renewal' }, sys: true },
+      { who: 'us', name: 'GRANT AGENT', html: 'Three options from our AW27 studio range, costed against approved factories:<table><tr><th>OPTION</th><th>FOB</th><th>MOQ</th><th>EX-FACTORY</th></tr><tr><td>A · Magnetic flap</td><td class="pick">£8.20</td><td>1,500</td><td>Wk 26</td></tr><tr><td>B · Zip top</td><td>£8.65</td><td>2,000</td><td>Wk 25</td></tr><tr><td>C · Woven trim</td><td>£9.40</td><td>1,200</td><td>Wk 27</td></tr></table><div style="margin-top:10px">Option A hits target with GRS recycled PU and lands Felixstowe week 31. Samples can ship in 9 days. Shall I hold capacity?' },
+      { who: 'them', name: 'BUYING AGENT · UK HIGH STREET RETAILER', text: 'Option A. Can you do £7.95 at 3,000 across 4 colours?' },
+      { trace: { fn: 'negotiate', args: '{ factory: "F-218", target: 7.95, qty: 3000, colours: 4 }', res: 'counter £8.05 if colours consolidate to one PU base' } },
+      { trace: { fn: 'escalate_to_human', args: '{ to: "account manager", reason: "margin below floor at £7.95" }', res: 'approved £8.05 by J. (Grant) in 3 min' }, sys: true },
+      { who: 'us', name: 'GRANT AGENT', text: '£8.05 FOB at 3,000 units, 4 colours on a single PU base, approved by your Grant account manager. Samples dispatch 11 June. I have reserved line capacity at the factory for 72 hours.' }
+    ]
+  },
+  factory: {
+    title: 'GRANT AGENT ↔ FACTORY AGENTS',
+    steps: [
+      { who: 'us', name: 'GRANT AGENT', text: 'RFQ GI-AW27-F022: women\'s knit trainer, EVA sole, recycled upper. 6,000 pairs, sizes 3 to 8, 2 colours. Quote FOB HK, MOQ, lead time and capacity for June to August.' },
+      { trace: { fn: 'find_seller', args: '{ category: "footwear", capability: "knit upper", audit: "current" }', res: '5 factory agents matched across CN, VN' } },
+      { trace: { fn: 'request_quote × 5', args: '{ rfq: "GI-AW27-F022", tech_pack: "attached" }', res: 'broadcast to 5 factory agents' } },
+      { who: 'them', name: 'FACTORY AGENT · DONGGUAN', text: 'US$9.80 FOB, MOQ 1,200 per colour, 55 days after sample approval. Capacity confirmed for July.' },
+      { who: 'them', name: 'FACTORY AGENT · HO CHI MINH CITY', text: 'US$10.40 FOB, MOQ 3,000, 60 days. Duty advantage into UK under the UK–Vietnam FTA.' },
+      { trace: { fn: 'landed_cost.compare', args: '{ quotes: 5, destination: "GB", incoterm: "FOB" }', res: 'VN lands 6% cheaper after duty despite higher FOB' } },
+      { trace: { fn: 'counter_quote', args: '{ factory: "VN-112", price: 10.10, qty: 6000 }', res: 'accepted at US$10.15' } },
+      { who: 'us', name: 'GRANT AGENT', html: 'Summary for the merchandiser:<table><tr><th>FACTORY</th><th>FOB</th><th>LANDED UK</th><th>LEAD</th></tr><tr><td>Ho Chi Minh City</td><td>$10.15</td><td class="pick">$11.92</td><td>60d</td></tr><tr><td>Dongguan</td><td>$9.80</td><td>$12.71</td><td>55d</td></tr></table><div style="margin-top:10px">Recommend Vietnam on landed cost. Awaiting your approval to issue the sample order.</div>' }
+    ]
+  },
+  status: {
+    title: 'BUYER AGENT ↔ GRANT AGENT · 02:14 GMT',
+    steps: [
+      { who: 'them', name: 'BUYING AGENT · UK BRAND', text: 'Status on PO 48812 and 48813? Our planning run needs confirmed in-store dates.' },
+      { trace: { fn: 'orders.get', args: '{ po: ["48812", "48813"] }', res: '2 orders · 9 styles · 21,400 units' } },
+      { trace: { fn: 'factory.milestones', args: '{ po: "48812" }', res: 'cutting done · sewing 74% · inline QC passed' } },
+      { trace: { fn: 'factory.milestones', args: '{ po: "48813" }', res: 'trim delay 4 days · recovery plan from factory' }, sys: true },
+      { trace: { fn: 'logistics.booking', args: '{ po: ["48812", "48813"] }', res: 'vessel ETD 18 Jul Yantian · ETA Felixstowe 21 Aug' } },
+      { who: 'us', name: 'GRANT AGENT', html: '<b>PO 48812</b>: on schedule. Sewing 74%, inline QC passed, ships 18 July, in DC 23 August.<br><br><b>PO 48813</b>: zip trim arrived 4 days late. Factory is running a Saturday shift; still makes the 18 July vessel. If that slips, air freight for the 2 lead styles adds £0.38 per unit. Want me to pre-approve that as a fallback?' },
+      { who: 'them', name: 'BUYING AGENT · UK BRAND', text: 'Pre-approve air fallback for the lead styles only. Send me the QC report.' },
+      { trace: { fn: 'accept_offer', args: '{ option: "air-fallback", styles: ["S-2201", "S-2207"], cap_gbp: 0.38 }', res: 'logged · Grant ops notified' } },
+      { who: 'us', name: 'GRANT AGENT', text: 'Done. Fallback pre-approved for S-2201 and S-2207. Inline QC report for PO 48812 sent to your planning inbox and attached to the order record.' }
+    ]
+  }
+};
+
+const chat = document.getElementById('chat'), trace = document.getElementById('trace'), title = document.getElementById('chat-title');
+let runId = 0, current = 'buyer', started = false;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+
+async function run(key, override) {
+  const id = ++runId; current = key;
+  chat.innerHTML = ''; trace.innerHTML = '';
+  title.textContent = SCN[key].title;
+  document.querySelectorAll('.desk-tabs button').forEach(b => b.classList.toggle('on', b.dataset.scn === key));
+  const steps = SCN[key].steps.map((s, i) => (i === 0 && override) ? { ...s, text: override } : s);
+  for (const s of steps) {
+    if (id !== runId) return;
+    if (s.trace) {
+      await sleep(550); if (id !== runId) return;
+      const d = document.createElement('div'); d.className = 'call' + (s.sys ? ' sys' : '');
+      d.innerHTML = `<div class="fn">${esc(s.trace.fn)}</div><div class="args">${esc(s.trace.args)}</div><div class="res">${esc(s.trace.res)}</div>`;
+      trace.appendChild(d); trace.scrollTop = trace.scrollHeight;
+    } else {
+      const t = document.createElement('div'); t.className = 'typing' + (s.who === 'us' ? ' us' : ''); t.innerHTML = '<i></i><i></i><i></i>';
+      chat.appendChild(t); chat.scrollTop = chat.scrollHeight;
+      await sleep(s.who === 'us' ? 1300 : 900); if (id !== runId) return;
+      t.remove();
+      const m = document.createElement('div'); m.className = 'msg ' + s.who;
+      m.innerHTML = `<div class="who">${esc(s.name)}</div><div class="bubble">${s.html ? s.html : esc(s.text)}</div>`;
+      chat.appendChild(m); chat.scrollTop = chat.scrollHeight;
+      await sleep(700);
+    }
+  }
+}
+document.querySelectorAll('.desk-tabs button').forEach(b => b.addEventListener('click', () => run(b.dataset.scn)));
+document.getElementById('replay').addEventListener('click', () => run(current));
+new IntersectionObserver((es, o) => { if (es[0].isIntersecting && !started) { started = true; run('buyer'); o.disconnect(); } }, { threshold: .25 }).observe(document.getElementById('desk'));
+
+document.getElementById('briefForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = document.getElementById('briefInput').value.trim();
+  started = true;
+  document.getElementById('desk').scrollIntoView({ behavior: 'smooth' });
+  setTimeout(() => run('buyer', v || undefined), 600);
+});
+</script>
+</body>
+</html>
