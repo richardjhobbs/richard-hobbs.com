@@ -8,7 +8,7 @@
 <meta name="description" content="Concept website for Grant International: design-led sourcing of accessories, bags, footwear and apparel from the Far East, with an agent desk for buyers and suppliers. Prepared by VIA Labs.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
 <script type="module">
   // WebMCP: the concept page itself is agent-readable.
@@ -17,7 +17,7 @@
     status: 'concept preview',
     categories: ['accessories', 'bags', 'footwear', 'apparel'],
     services: ['trend and design', 'development and sampling', 'sourcing and costing', 'compliance and QC', 'production and logistics'],
-    markets: ['United Kingdom'], founded: 1998, hq: 'Sale, Cheshire, UK',
+    markets: ['United Kingdom'], customers: 'UK sports, casual and streetwear brands and retailers', founded: 1998, hq: 'Sale, Cheshire, UK',
     sourcing_regions: ['Far East'],
     agent_desk: 'coming soon, via VIA Labs'
   };
@@ -36,22 +36,22 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 :root {
-  --paper: #f6f2ea;
-  --paper-hi: #fbf9f4;
-  --bone: #ebe4d6;
-  --line: #d9d0bf;
-  --ink: #16140f;
-  --ink-2: #3b372f;
-  --stone: #857d6f;
-  --cinnabar: #c2412b;
-  --cinnabar-soft: rgba(194,65,43,.10);
-  --jade: #2f6b57;
-  --night: #121210;
-  --night-2: #1b1a17;
+  --paper: #f1f1ee;
+  --paper-hi: #fafaf8;
+  --bone: #e3e3de;
+  --line: #d4d4cd;
+  --ink: #0c0c0c;
+  --ink-2: #36362f;
+  --stone: #76766d;
+  --cinnabar: #ff4d00;
+  --cinnabar-soft: rgba(255,77,0,.10);
+  --jade: #3d6b4f;
+  --night: #0c0c0c;
+  --night-2: #161615;
   --night-line: #2c2a25;
   --night-text: #ece6da;
   --night-mid: #9a9284;
-  --serif: 'Fraunces', Georgia, serif;
+  --serif: 'Archivo', 'Arial Narrow', sans-serif;
   --sans: 'Inter Tight', system-ui, sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, monospace;
   --max: 1240px;
@@ -73,10 +73,10 @@ section { padding: 120px 0; }
 
 /* concept ribbon */
 .ribbon { background: var(--ink); color: var(--paper); font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-align: center; padding: 8px 16px; }
-.ribbon a { color: #f0a493; text-decoration: underline; text-underline-offset: 3px; }
+.ribbon a { color: #ff9a6b; text-decoration: underline; text-underline-offset: 3px; }
 
 /* nav */
-nav.top { position: sticky; top: 0; z-index: 50; background: rgba(246,242,234,.86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+nav.top { position: sticky; top: 0; z-index: 50; background: rgba(241,241,238,.88); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
 nav.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; }
 .mark { display: flex; flex-direction: column; line-height: 1; }
 .mark b { font-family: var(--serif); font-weight: 400; font-size: 26px; letter-spacing: .02em; }
@@ -123,7 +123,7 @@ nav.top .wrap { display: flex; align-items: center; justify-content: space-betwe
 .stage.live { color: var(--cinnabar); }
 @keyframes pulse { 0%,100% { width: 30%; } 50% { width: 85%; } }
 .float-msg { position: absolute; left: -38px; bottom: -96px; background: var(--night); color: var(--night-text); border-radius: 14px; padding: 14px 16px; width: 290px; font-size: 13px; box-shadow: 0 24px 50px -20px rgba(0,0,0,.5); animation: rise 1s 1.4s both; }
-.float-msg .who { font-family: var(--mono); font-size: 10px; color: #f0a493; letter-spacing: .08em; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }
+.float-msg .who { font-family: var(--mono); font-size: 10px; color: #ff9a6b; letter-spacing: .08em; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }
 .float-msg .who::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: #5fd39a; box-shadow: 0 0 0 3px rgba(95,211,154,.18); }
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 @media (max-width: 640px) { .pack-body { grid-template-columns: 1fr; } .float-msg { position: relative; left: 0; bottom: 0; margin-top: 16px; width: auto; } }
@@ -136,8 +136,8 @@ nav.top .wrap { display: flex; align-items: center; justify-content: space-betwe
 .stat b { font-family: var(--serif); font-weight: 300; font-size: 54px; line-height: 1; display: block; letter-spacing: -.03em; }
 .stat b:not([data-count]) { font-size: 34px; padding-top: 12px; }
 .trusted { padding: 44px 0; border-bottom: 1px solid var(--line); }
-.trusted .wrap { display: flex; align-items: center; gap: 48px; flex-wrap: wrap; }
-.logos { display: flex; gap: 48px; flex-wrap: wrap; font-family: var(--serif); font-size: 24px; color: var(--ink-2); flex: 1; justify-content: space-between; }
+.trusted .wrap { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+.logos { display: flex; gap: 20px 40px; flex-wrap: wrap; font-family: var(--serif); font-size: 26px; color: var(--ink-2); width: 100%; justify-content: space-between; }
 .logos span { opacity: .75; transition: opacity .2s; } .logos span:hover { opacity: 1; color: var(--cinnabar); }
 @media (max-width: 760px) { .logos { gap: 14px 28px; font-size: 19px; justify-content: flex-start; } }
 .stat b sup { font-size: 22px; color: var(--cinnabar); vertical-align: top; margin-left: 2px; }
@@ -179,17 +179,17 @@ nav.top .wrap { display: flex; align-items: center; justify-content: space-betwe
 .board { display: grid; grid-template-columns: repeat(6, 1fr); grid-auto-rows: 70px; gap: 10px; }
 .tile { border-radius: 12px; position: relative; overflow: hidden; }
 .tile .lbl { position: absolute; left: 10px; bottom: 9px; font-family: var(--mono); font-size: 9.5px; letter-spacing: .08em; text-transform: uppercase; }
-.t1 { grid-column: span 3; grid-row: span 3; background: radial-gradient(120% 80% at 30% 20%, #d9b48a, #8a5a36 60%, #4a2f1d); }
+.t1 { grid-column: span 3; grid-row: span 3; background: radial-gradient(120% 90% at 30% 20%, #4a4a48, #1c1c1b 60%, #090909); }
 .t1::after { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(115deg, rgba(255,255,255,.05) 0 2px, transparent 2px 7px); }
-.t2 { grid-column: span 3; grid-row: span 2; background: linear-gradient(135deg, #2f6b57, #19382e); }
+.t2 { grid-column: span 3; grid-row: span 2; background: linear-gradient(135deg, #59644c, #2c3326); }
 .t2::after { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(0deg, rgba(255,255,255,.06) 0 1px, transparent 1px 4px), repeating-linear-gradient(90deg, rgba(255,255,255,.06) 0 1px, transparent 1px 4px); }
-.t3 { grid-column: span 2; grid-row: span 2; background: #c2412b; }
+.t3 { grid-column: span 2; grid-row: span 2; background: #ff4d00; }
 .t3::after { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 50% 50%, rgba(255,255,255,.18) 1.5px, transparent 2px) 0 0/10px 10px; }
-.t4 { grid-column: span 1; grid-row: span 1; background: #e9dcc2; }
-.t5 { grid-column: span 1; grid-row: span 2; background: #16140f; }
+.t4 { grid-column: span 1; grid-row: span 1; background: #e6e2d6; }
+.t5 { grid-column: span 1; grid-row: span 2; background: #0c0c0c; }
 .t6 { grid-column: span 3; grid-row: span 1; background: var(--paper-hi); border: 1px solid var(--line); display: flex; align-items: center; gap: 8px; padding: 0 14px; }
 .t6 i { flex: 1; height: 34px; border-radius: 6px; }
-.t7 { grid-column: span 2; grid-row: span 1; background: #b9a68a; }
+.t7 { grid-column: span 2; grid-row: span 1; background: linear-gradient(100deg, #8d9093, #e9ecee 45%, #9da0a3 60%, #d5d8da); }
 .t1 .lbl, .t2 .lbl, .t3 .lbl, .t5 .lbl { color: rgba(255,255,255,.85); }
 .t4 .lbl, .t7 .lbl { color: rgba(0,0,0,.6); }
 .studio-list { margin-top: 36px; display: flex; flex-direction: column; }
@@ -222,10 +222,10 @@ nav.top .wrap { display: flex; align-items: center; justify-content: space-betwe
 
 /* agent desk */
 .desk { background: var(--night); color: var(--night-text); position: relative; overflow: hidden; }
-.desk::before { content: ''; position: absolute; inset: 0; background: radial-gradient(60% 50% at 85% 0%, rgba(194,65,43,.18), transparent 70%), radial-gradient(50% 40% at 0% 100%, rgba(47,107,87,.18), transparent 70%); pointer-events: none; }
+.desk::before { content: ''; position: absolute; inset: 0; background: radial-gradient(60% 50% at 85% 0%, rgba(255,77,0,.18), transparent 70%), radial-gradient(50% 40% at 0% 100%, rgba(47,107,87,.18), transparent 70%); pointer-events: none; }
 .desk .wrap { position: relative; }
 .desk .eyebrow { color: var(--night-mid); }
-.desk h2 em { color: #f0866f; }
+.desk h2 em { color: #ff6a2b; }
 .desk .lede { color: var(--night-mid); }
 .desk-tabs { display: inline-flex; border: 1px solid var(--night-line); border-radius: 999px; padding: 4px; margin: 48px 0 22px; background: var(--night-2); flex-wrap: wrap; }
 .desk-tabs button { background: none; border: 0; color: var(--night-mid); font-family: var(--sans); font-size: 14px; padding: 10px 20px; border-radius: 999px; cursor: pointer; transition: all .2s; }
@@ -244,20 +244,20 @@ nav.top .wrap { display: flex; align-items: center; justify-content: space-betwe
 .msg.them { align-self: flex-start; }
 .msg.them .bubble { background: #26241f; border-top-left-radius: 4px; }
 .msg.us { align-self: flex-end; }
-.msg.us .who { text-align: right; color: #f0a493; }
-.msg.us .bubble { background: #3a1c15; border: 1px solid #5a2a1f; border-top-right-radius: 4px; }
+.msg.us .who { text-align: right; color: #ff9a6b; }
+.msg.us .bubble { background: #2e1607; border: 1px solid #5c260a; border-top-right-radius: 4px; }
 .msg .bubble table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 12.5px; }
 .msg .bubble td, .msg .bubble th { padding: 6px 6px; border-top: 1px solid rgba(255,255,255,.08); text-align: left; }
 .msg .bubble th { font-family: var(--mono); font-weight: 400; font-size: 10px; color: var(--night-mid); letter-spacing: .06em; }
 .msg .bubble .pick { color: #5fd39a; }
 .typing { display: inline-flex; gap: 4px; padding: 14px 16px; background: #26241f; border-radius: 14px; align-self: flex-start; }
-.typing.us { align-self: flex-end; background: #3a1c15; }
+.typing.us { align-self: flex-end; background: #2e1607; }
 .typing i { width: 6px; height: 6px; border-radius: 50%; background: var(--night-mid); animation: blink 1s infinite; }
 .typing i:nth-child(2) { animation-delay: .15s; } .typing i:nth-child(3) { animation-delay: .3s; }
 @keyframes blink { 0%,100% { opacity: .25; } 50% { opacity: 1; } }
 .trace { flex: 1; padding: 18px 20px; font-family: var(--mono); font-size: 11.5px; line-height: 1.6; overflow-y: auto; max-height: 560px; display: flex; flex-direction: column; gap: 12px; }
 .call { border-left: 2px solid var(--night-line); padding-left: 12px; animation: rise .35s both; }
-.call .fn { color: #f0a493; }
+.call .fn { color: #ff9a6b; }
 .call .fn::before { content: '→ '; color: var(--night-mid); }
 .call .args { color: var(--night-mid); white-space: pre-wrap; word-break: break-word; }
 .call .res { color: #5fd39a; margin-top: 3px; white-space: pre-wrap; word-break: break-word; }
@@ -282,7 +282,7 @@ nav.top .wrap { display: flex; align-items: center; justify-content: space-betwe
 .core > p { font-size: 13.5px; color: #b8b0a2; margin-bottom: 18px; }
 .core-layers { display: flex; flex-direction: column; gap: 8px; }
 .layer { border: 1px solid #34312a; border-radius: 10px; padding: 10px 14px; display: flex; justify-content: space-between; gap: 12px; font-size: 13.5px; }
-.layer code { font-family: var(--mono); font-size: 11px; color: #f0a493; white-space: nowrap; }
+.layer code { font-family: var(--mono); font-size: 11px; color: #ff9a6b; white-space: nowrap; }
 .via-tag { position: absolute; top: -12px; right: 20px; background: var(--cinnabar); color: #fff; font-family: var(--mono); font-size: 10px; letter-spacing: .12em; padding: 5px 10px; border-radius: 999px; }
 .flow-arrows { font-family: var(--mono); color: var(--stone); font-size: 12px; text-align: center; display: none; }
 @media (max-width: 960px) { .stack-diagram { grid-template-columns: 1fr; padding: 20px; } .layer { flex-direction: column; gap: 2px; } }
@@ -318,9 +318,19 @@ footer h5 { font-family: var(--mono); font-weight: 400; font-size: 10.5px; lette
 footer ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
 footer a:hover { color: var(--night-text); }
 .foot-bottom { display: flex; justify-content: space-between; gap: 16px; padding-top: 26px; font-family: var(--mono); font-size: 11px; flex-wrap: wrap; }
-.foot-bottom a { color: #f0a493; }
+.foot-bottom a { color: #ff9a6b; }
 @media (max-width: 760px) { .foot-grid { grid-template-columns: 1fr 1fr; } }
 
+h1, h2 { font-weight: 800; font-stretch: 70%; text-transform: uppercase; letter-spacing: -.005em; line-height: .9; }
+h1 em, h2 em { font-style: normal; }
+h3, .studio-list h4, .hubrow h4, .benefit h4, .resp-card h4 { font-weight: 700 !important; font-stretch: 78%; text-transform: uppercase; letter-spacing: .005em; }
+.mark b { font-weight: 800; font-stretch: 72%; text-transform: uppercase; letter-spacing: .04em; font-size: 28px; }
+.stat b, .desk-foot b { font-weight: 800 !important; font-stretch: 70%; text-transform: uppercase; }
+.logos { font-weight: 700; font-stretch: 75%; text-transform: uppercase; letter-spacing: .02em; }
+.hero h1 { font-size: clamp(60px, 8.4vw, 124px); white-space: nowrap; }
+.contact h2 { font-size: clamp(48px, 7.6vw, 116px); }
+.btn { border-radius: 4px; text-transform: uppercase; letter-spacing: .06em; font-size: 12.5px; font-weight: 600; }
+.pack, .cats, .map, .console, .desk-foot, .stack-diagram, .core { border-radius: 8px; }
 .reveal { opacity: 0; transform: translateY(22px); transition: opacity .9s ease, transform .9s ease; }
 .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: none; } .draw * { stroke-dashoffset: 0 !important; } }
@@ -348,9 +358,9 @@ footer a:hover { color: var(--night-text); }
 <header class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Design-led sourcing · UK × Far East</span>
-      <h1>From sketch<br>to <em>shelf.</em></h1>
-      <p class="lede">Since 1998, Grant International has designed and sourced accessories, bags, footwear and apparel for Britain's best-known fashion names. Our own studio, specialist factories across the Far East, and one team accountable from first sketch to final delivery.</p>
+      <span class="eyebrow">Sports, casual &amp; streetwear sourcing</span>
+      <h1>Built for<br>the <em>drop.</em></h1>
+      <p class="lede">Since 1998, Grant International has designed and sourced accessories, bags, footwear and apparel for the UK's leading sports, casual and streetwear brands and retailers. Our own studio, specialist factories across the Far East, and one team accountable from first sketch to final delivery.</p>
       <div class="hero-ctas">
         <a href="#desk" class="btn solid">See the agent desk <span class="arr">→</span></a>
         <a href="#categories" class="btn ghost">What we make</a>
@@ -359,33 +369,35 @@ footer a:hover { color: var(--night-text); }
     </div>
 
     <div class="pack">
-      <div class="pack-head"><span>TECH PACK · <b>GI-AW27-B014</b></span><span>REV 03</span></div>
+      <div class="pack-head"><span>TECH PACK · <b>GI-SS27-B014</b></span><span>REV 03</span></div>
       <div class="pack-body">
         <div class="pack-art">
-          <svg viewBox="0 0 300 260" fill="none" stroke="#16140f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" class="draw">
-            <path d="M70 100 Q72 90 82 90 L218 90 Q228 90 230 100 L246 214 Q247 226 234 226 L66 226 Q53 226 54 214 Z"/>
-            <path d="M112 90 Q112 38 150 38 Q188 38 188 90"/>
-            <path d="M124 90 Q124 52 150 52 Q176 52 176 90"/>
-            <path d="M74 104 L226 104" stroke-dasharray="3 4"/>
-            <path d="M84 120 L216 120 L222 168 Q150 186 78 168 Z"/>
-            <rect x="140" y="160" width="20" height="14" rx="2" stroke="#c2412b"/>
-            <path d="M64 212 L236 212" stroke-dasharray="3 4"/>
-            <line x1="54" y1="244" x2="246" y2="244" stroke="#c2412b" stroke-width="1"/>
-            <line x1="54" y1="238" x2="54" y2="250" stroke="#c2412b" stroke-width="1"/>
-            <line x1="246" y1="238" x2="246" y2="250" stroke="#c2412b" stroke-width="1"/>
-            <line x1="268" y1="90" x2="268" y2="226" stroke="#c2412b" stroke-width="1"/>
-            <line x1="262" y1="90" x2="274" y2="90" stroke="#c2412b" stroke-width="1"/>
-            <line x1="262" y1="226" x2="274" y2="226" stroke="#c2412b" stroke-width="1"/>
+          <svg viewBox="0 0 300 260" fill="none" stroke="#0c0c0c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" class="draw">
+            <path d="M58 150 Q50 108 92 96 L208 96 Q250 108 242 150 Q236 202 190 212 L110 212 Q64 202 58 150 Z"/>
+            <path d="M66 124 Q150 100 234 124" stroke-dasharray="3 4"/>
+            <path d="M70 130 Q150 108 230 130"/>
+            <circle cx="226" cy="130" r="4" stroke="#ff4d00"/>
+            <path d="M92 160 Q150 146 208 160 L200 196 Q150 206 100 196 Z"/>
+            <path d="M98 168 Q150 156 202 168" stroke-dasharray="3 4"/>
+            <path d="M62 128 Q30 54 150 36 Q270 54 238 128"/>
+            <rect x="140" y="29" width="20" height="14" rx="2" stroke="#ff4d00"/>
+            <path d="M120 180 L180 180" stroke="#ff4d00"/>
+            <line x1="50" y1="244" x2="250" y2="244" stroke="#ff4d00" stroke-width="1"/>
+            <line x1="50" y1="238" x2="50" y2="250" stroke="#ff4d00" stroke-width="1"/>
+            <line x1="250" y1="238" x2="250" y2="250" stroke="#ff4d00" stroke-width="1"/>
+            <line x1="270" y1="96" x2="270" y2="212" stroke="#ff4d00" stroke-width="1"/>
+            <line x1="264" y1="96" x2="276" y2="96" stroke="#ff4d00" stroke-width="1"/>
+            <line x1="264" y1="212" x2="276" y2="212" stroke="#ff4d00" stroke-width="1"/>
           </svg>
-          <span style="position:absolute;left:50%;bottom:4px;transform:translateX(-50%);font-family:var(--mono);font-size:9.5px;color:var(--cinnabar)">W 34 CM</span>
-          <span style="position:absolute;right:2px;top:52%;font-family:var(--mono);font-size:9.5px;color:var(--cinnabar);writing-mode:vertical-rl">H 26 CM</span>
+          <span style="position:absolute;left:50%;bottom:4px;transform:translateX(-50%);font-family:var(--mono);font-size:9.5px;color:var(--cinnabar)">W 30 CM</span>
+          <span style="position:absolute;right:2px;top:52%;font-family:var(--mono);font-size:9.5px;color:var(--cinnabar);writing-mode:vertical-rl">H 18 CM</span>
         </div>
         <div class="specs">
-          <div><small>Style</small>Structured tote, magnetic flap</div>
-          <div><small>Material</small>Recycled PU, GRS certified</div>
-          <div><small>Colourways</small><span class="swatches"><i style="background:#16140f"></i><i style="background:#8a5a36"></i><i style="background:#2f6b57"></i><i style="background:#e9dcc2"></i></span></div>
-          <div><small>Order</small>3,000 units · 4 colours</div>
-          <div><small>Delivery</small>Felixstowe · Wk 32</div>
+          <div><small>Style</small>Sling bag, two-way zip, reflective trim</div>
+          <div><small>Material</small>Recycled ripstop, GRS certified</div>
+          <div><small>Colourways</small><span class="swatches"><i style="background:#0c0c0c"></i><i style="background:#ff4d00"></i><i style="background:#9a9c9e"></i><i style="background:#3f4a3a"></i></span></div>
+          <div><small>Order</small>10,000 units · 4 colours</div>
+          <div><small>Delivery</small>UK DC · Wk 28</div>
         </div>
       </div>
       <div class="stages">
@@ -409,14 +421,14 @@ footer a:hover { color: var(--night-text); }
     <div class="stat"><b data-count="1998">0</b><span>Designing and sourcing since</span></div>
     <div class="stat"><b data-count="4">0</b><span>Core categories, one team</span></div>
     <div class="stat"><b>In-house</b><span>Design, CAD and sampling</span></div>
-    <div class="stat"><b>Right <em style="color:var(--cinnabar)">first</em> time</b><span>Factories prepared before production</span></div>
+    <div class="stat"><b>Right <em style="color:var(--cinnabar);margin-right:.22em">first</em>time</b><span>Factories prepared before production</span></div>
   </div>
 </section>
 
 <section class="trusted">
   <div class="wrap">
     <span class="eyebrow">Trusted by</span>
-    <div class="logos"><span>Barbour</span><span>Lyle &amp; Scott</span><span>Ted Baker</span><span>Pretty Green</span><span>AFC Asian Cup 2019</span></div>
+    <div class="logos"><span>JD Sports</span><span>Barbour</span><span>Lyle &amp; Scott</span><span>Ted Baker</span><span>Pretty Green</span><span>AFC Asian Cup 2019</span></div>
   </div>
 </section>
 
@@ -428,13 +440,13 @@ footer a:hover { color: var(--night-text); }
         <span class="eyebrow">What we make</span>
         <h2>Four categories.<br><em>One</em> point of accountability.</h2>
       </div>
-      <p class="lede">Buyers come to us for a single category and stay for the range. Shared materials knowledge, shared factories and a shared critical path mean a bag, a shoe and a jacket can land in store together, colour matched and on time.</p>
+      <p class="lede">Buyers come to us for a single category and stay for the range. Shared materials knowledge, shared factories and a shared critical path mean a backpack, a slider and a track top can drop together, colour matched and on time.</p>
     </div>
 
     <div class="cats reveal">
       <article class="cat">
         <span class="num">01</span>
-        <svg viewBox="0 0 200 170" fill="none" stroke="#16140f" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+        <svg viewBox="0 0 200 170" fill="none" stroke="#0c0c0c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
           <path d="M40 110 Q40 56 100 52 Q160 56 160 110 Z"/>
           <path d="M100 52 L100 110 M70 60 Q78 84 76 110 M130 60 Q122 84 124 110" stroke-dasharray="3 4"/>
           <path class="accent" d="M40 110 Q100 100 160 110 Q186 114 192 126 Q140 118 100 120 Q60 120 40 110 Z"/>
@@ -443,26 +455,27 @@ footer a:hover { color: var(--night-text); }
           <rect x="128" y="138" width="44" height="22" rx="4"/><circle cx="150" cy="149" r="4" class="accent"/>
         </svg>
         <h3>Accessories</h3>
-        <p>Headwear, scarves, belts, small leather goods, hair and jewellery, built to sit alongside the core range.</p>
-        <div class="tags"><span>Headwear</span><span>SLG</span><span>Belts</span><span>Cold weather</span></div>
+        <p>Caps, beanies, bucket hats, gloves, snoods and socks. The add-ons that lift basket value at the till.</p>
+        <div class="tags"><span>Caps</span><span>Beanies</span><span>Bucket hats</span><span>Cold weather</span></div>
       </article>
       <article class="cat">
         <span class="num">02</span>
-        <svg viewBox="0 0 200 170" fill="none" stroke="#16140f" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M44 70 Q45 62 54 62 L146 62 Q155 62 156 70 L166 148 Q167 156 158 156 L42 156 Q33 156 34 148 Z"/>
-          <path d="M74 62 Q74 24 100 24 Q126 24 126 62"/>
-          <path d="M84 62 Q84 36 100 36 Q116 36 116 62"/>
-          <path class="accent" d="M52 78 L148 78 L152 112 Q100 126 48 112 Z"/>
-          <rect x="93" y="106" width="14" height="10" rx="2" class="accent"/>
-          <path d="M40 146 L160 146" stroke-dasharray="3 4"/>
+        <svg viewBox="0 0 200 170" fill="none" stroke="#0c0c0c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M62 52 Q62 30 100 28 Q138 30 138 52 L146 150 Q146 158 138 158 L62 158 Q54 158 54 150 Z"/>
+          <path d="M88 28 Q100 14 112 28"/>
+          <path d="M66 64 Q100 52 134 64" stroke-dasharray="3 4"/>
+          <path class="accent" d="M70 98 L130 98 L134 148 L66 148 Z"/>
+          <path class="accent" d="M72 110 L128 110"/>
+          <path d="M54 70 Q36 96 42 140 M146 70 Q164 96 158 140"/>
+          <circle cx="124" cy="110" r="2.5"/>
         </svg>
         <h3>Bags</h3>
-        <p>Totes, crossbody, backpacks and travel. Structured and soft builds in leather, PU, nylon and recycled textiles.</p>
-        <div class="tags"><span>Handbags</span><span>Backpacks</span><span>Travel</span><span>Kids</span></div>
+        <p>Backpacks, sling and cross-body bags, holdalls and gym bags in ripstop, nylon, PU and recycled technical fabrics.</p>
+        <div class="tags"><span>Backpacks</span><span>Sling bags</span><span>Holdalls</span><span>Kids</span></div>
       </article>
       <article class="cat">
         <span class="num">03</span>
-        <svg viewBox="0 0 200 170" fill="none" stroke="#16140f" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+        <svg viewBox="0 0 200 170" fill="none" stroke="#0c0c0c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
           <path d="M22 118 L22 100 Q24 88 38 84 L72 74 Q86 56 100 54 L116 54 Q122 70 138 78 L164 88 Q182 94 182 108 L182 118 Q182 126 172 126 L32 126 Q22 126 22 118 Z"/>
           <path class="accent" d="M22 112 L182 112"/>
           <path d="M84 70 L96 80 M92 64 L104 74 M100 58 L112 68" class="accent"/>
@@ -470,21 +483,21 @@ footer a:hover { color: var(--night-text); }
           <path d="M100 54 Q96 40 108 38 L118 40 Q122 46 116 54"/>
         </svg>
         <h3>Footwear</h3>
-        <p>Casual, fashion, slippers and seasonal. Lasts, soles and materials developed with specialist footwear factories.</p>
-        <div class="tags"><span>Trainers</span><span>Sandals</span><span>Slippers</span><span>Boots</span></div>
+        <p>Trainers, sliders, sandals and slippers. Lasts, soles and moulds developed with specialist footwear factories.</p>
+        <div class="tags"><span>Trainers</span><span>Sliders</span><span>Sandals</span><span>Slippers</span></div>
       </article>
       <article class="cat">
         <span class="num">04</span>
-        <svg viewBox="0 0 200 170" fill="none" stroke="#16140f" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M74 22 L52 30 L28 60 L44 76 L58 64 L58 152 L142 152 L142 64 L156 76 L172 60 L148 30 L126 22 Q100 40 74 22 Z"/>
-          <path class="accent" d="M100 36 L100 152"/>
-          <path d="M74 22 Q86 46 100 36 Q114 46 126 22"/>
-          <path d="M66 110 L88 110 L88 132 L66 132 Z M112 110 L134 110 L134 132 L112 132 Z" stroke-dasharray="3 4"/>
-          <path d="M58 144 L142 144" stroke-dasharray="3 4"/>
+        <svg viewBox="0 0 200 170" fill="none" stroke="#0c0c0c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M76 30 L52 38 L28 70 L44 84 L58 72 L58 158 L142 158 L142 72 L156 84 L172 70 L148 38 L124 30"/>
+          <path d="M76 30 Q70 6 100 6 Q130 6 124 30 Q116 46 100 46 Q84 46 76 30 Z"/>
+          <path class="accent" d="M94 46 L92 64 M106 46 L108 64"/>
+          <path class="accent" d="M70 112 L130 112 L138 142 L62 142 Z"/>
+          <path d="M58 150 L142 150 M28 70 L44 84" stroke-dasharray="3 4"/>
         </svg>
         <h3>Apparel</h3>
-        <p>Outerwear, knitwear, jersey and loungewear. Fit, fabric and wash development handled by our own technical team.</p>
-        <div class="tags"><span>Outerwear</span><span>Knitwear</span><span>Jersey</span><span>Lounge</span></div>
+        <p>Hoodies, fleece, track tops, joggers and puffers. Fit, fabric and print development handled by our own technical team.</p>
+        <div class="tags"><span>Fleece</span><span>Tracksuits</span><span>Outerwear</span><span>Graphics</span></div>
       </article>
     </div>
   </div>
@@ -514,13 +527,13 @@ footer a:hover { color: var(--night-text); }
 <section id="studio">
   <div class="wrap studio-grid">
     <div class="board reveal">
-      <div class="tile t1"><span class="lbl">AW27 · Saddle grain</span></div>
-      <div class="tile t2"><span class="lbl">Ripstop · Forest</span></div>
-      <div class="tile t3"><span class="lbl">Cinnabar</span></div>
-      <div class="tile t4"><span class="lbl">Oat</span></div>
-      <div class="tile t5"><span class="lbl">Ink</span></div>
-      <div class="tile t7"><span class="lbl">Suede · Taupe</span></div>
-      <div class="tile t6"><i style="background:#16140f"></i><i style="background:#8a5a36"></i><i style="background:#2f6b57"></i><i style="background:#c2412b"></i><i style="background:#e9dcc2"></i><i style="background:#b9a68a"></i></div>
+      <div class="tile t1"><span class="lbl">SS27 · Tech utility</span></div>
+      <div class="tile t2"><span class="lbl">Ripstop · Olive</span></div>
+      <div class="tile t3"><span class="lbl">Signal</span></div>
+      <div class="tile t4"><span class="lbl">Bone</span></div>
+      <div class="tile t5"><span class="lbl">Black</span></div>
+      <div class="tile t7"><span class="lbl">Reflective · Silver</span></div>
+      <div class="tile t6"><i style="background:#0c0c0c"></i><i style="background:#ff4d00"></i><i style="background:#59644c"></i><i style="background:#9a9c9e"></i><i style="background:#e6e2d6"></i><i style="background:#2b3a67"></i></div>
     </div>
     <div class="reveal">
       <span class="eyebrow">Design studio</span>
@@ -559,14 +572,14 @@ footer a:hover { color: var(--night-text); }
           <path class="route" d="M90 110 C 240 140, 420 260, 535 300"/>
           <path class="route" d="M90 110 C 220 180, 360 250, 450 240"/>
           <path class="route" d="M90 110 C 200 200, 330 270, 395 260"/>
-          <g class="hub"><circle class="pulse" cx="90" cy="110" r="9"/><circle cx="90" cy="110" r="5" fill="#16140f"/><text x="58" y="92">CHESHIRE, UK</text></g>
-          <g class="hub"><circle class="pulse" cx="640" cy="190" r="8"/><circle cx="640" cy="190" r="4.5" fill="#c2412b"/><text x="654" y="194">HONG KONG</text></g>
-          <g class="hub"><circle cx="600" cy="215" r="4" fill="#16140f"/><text x="560" y="236">GUANGDONG</text></g>
-          <g class="hub"><circle cx="660" cy="150" r="4" fill="#16140f"/><text x="672" y="154">ZHEJIANG</text></g>
-          <g class="hub"><circle cx="560" cy="270" r="4" fill="#16140f"/><text x="574" y="274">VIETNAM</text></g>
-          <g class="hub"><circle cx="535" cy="300" r="4" fill="#16140f"/><text x="549" y="316">CAMBODIA</text></g>
-          <g class="hub"><circle cx="450" cy="240" r="4" fill="#16140f"/><text x="416" y="226">BANGLADESH</text></g>
-          <g class="hub"><circle cx="395" cy="260" r="4" fill="#16140f"/><text x="352" y="282">INDIA</text></g>
+          <g class="hub"><circle class="pulse" cx="90" cy="110" r="9"/><circle cx="90" cy="110" r="5" fill="#0c0c0c"/><text x="58" y="92">CHESHIRE, UK</text></g>
+          <g class="hub"><circle class="pulse" cx="640" cy="190" r="8"/><circle cx="640" cy="190" r="4.5" fill="#ff4d00"/><text x="654" y="194">HONG KONG</text></g>
+          <g class="hub"><circle cx="600" cy="215" r="4" fill="#0c0c0c"/><text x="560" y="236">GUANGDONG</text></g>
+          <g class="hub"><circle cx="660" cy="150" r="4" fill="#0c0c0c"/><text x="672" y="154">ZHEJIANG</text></g>
+          <g class="hub"><circle cx="560" cy="270" r="4" fill="#0c0c0c"/><text x="574" y="274">VIETNAM</text></g>
+          <g class="hub"><circle cx="535" cy="300" r="4" fill="#0c0c0c"/><text x="549" y="316">CAMBODIA</text></g>
+          <g class="hub"><circle cx="450" cy="240" r="4" fill="#0c0c0c"/><text x="416" y="226">BANGLADESH</text></g>
+          <g class="hub"><circle cx="395" cy="260" r="4" fill="#0c0c0c"/><text x="352" y="282">INDIA</text></g>
         </svg>
         <span class="map-note">SCHEMATIC · REGIONS ILLUSTRATIVE, TO CONFIRM</span>
       </div>
@@ -692,7 +705,7 @@ footer a:hover { color: var(--night-text); }
       <a href="#desk" class="btn ghost">Connect an agent</a>
     </div>
     <form class="brief-box" id="briefForm">
-      <input type="text" id="briefInput" placeholder="e.g. 5,000 kids backpacks, recycled poly, landed UK by September" aria-label="Describe your brief">
+      <input type="text" id="briefInput" placeholder="e.g. 8,000 kids backpacks for back to school, recycled poly, UK DC by July" aria-label="Describe your brief">
       <button class="btn solid" type="submit">Brief the agent <span class="arr">→</span></button>
     </form>
     <div class="brief-hint">Demo only: your brief replays in the agent desk above.</div>
@@ -702,7 +715,7 @@ footer a:hover { color: var(--night-text); }
 <footer>
   <div class="wrap">
     <div class="foot-grid">
-      <div><a href="#" class="mark"><b>Grant</b><span>INTERNATIONAL</span></a><p style="margin-top:18px;max-width:300px">Design-led sourcing of accessories, bags, footwear and apparel for UK retail.</p></div>
+      <div><a href="#" class="mark"><b>Grant</b><span>INTERNATIONAL</span></a><p style="margin-top:18px;max-width:300px">Design-led sourcing of accessories, bags, footwear and apparel for UK sports, casual and streetwear.</p></div>
       <div><h5>Company</h5><ul><li><a href="#process">How we work</a></li><li><a href="#studio">Design studio</a></li><li><a href="#network">Supply network</a></li></ul></div>
       <div><h5>Categories</h5><ul><li><a href="#categories">Accessories</a></li><li><a href="#categories">Bags</a></li><li><a href="#categories">Footwear</a></li><li><a href="#categories">Apparel</a></li></ul></div>
       <div><h5>Agents</h5><ul><li><a href="#desk">Agent desk</a></li><li><a href="#via">Built on VIA</a></li><li><a href="https://www.getvia.xyz" target="_blank" rel="noopener">getvia.xyz</a></li></ul></div>
@@ -732,35 +745,35 @@ const SCN = {
   buyer: {
     title: 'BUYER AGENT ↔ GRANT AGENT',
     steps: [
-      { who: 'them', name: 'BUYING AGENT · UK HIGH STREET RETAILER', text: 'Brief for AW27 womenswear accessories: structured tote, 4 colourways, 3,000 units. Recycled material preferred. Target £8.50 FOB, landed Felixstowe by week 32. What can you do?' },
-      { trace: { fn: 'get_buyer_context', args: '{ account: "retailer-uk-014", season: "AW27" }', res: 'price architecture, last 3 seasons sell-through, approved factories' } },
-      { trace: { fn: 'studio.match_designs', args: '{ category: "bags", style: "structured tote", trend: "AW27 heritage" }', res: '3 in-house designs matched · tech packs ready' } },
-      { trace: { fn: 'request_quote × 3 factories', args: '{ style: "GI-AW27-B014", qty: 3000, material: "recycled PU (GRS)" }', res: '3 quotes returned in 41s' } },
+      { who: 'them', name: 'BUYING AGENT · UK SPORTS FASHION RETAILER', text: 'Own-brand brief for SS27: sling bag for the summer drop, 4 colourways, 10,000 units. Recycled fabric preferred. Target £3.40 FOB, in our UK DC by week 28. What can you do?' },
+      { trace: { fn: 'get_buyer_context', args: '{ account: "retailer-uk-014", season: "SS27" }', res: 'price architecture, last 3 seasons sell-through, approved factories' } },
+      { trace: { fn: 'studio.match_designs', args: '{ category: "bags", style: "sling bag", trend: "SS27 tech utility" }', res: '3 in-house designs matched · tech packs ready' } },
+      { trace: { fn: 'request_quote × 3 factories', args: '{ style: "GI-SS27-B014", qty: 10000, material: "recycled ripstop (GRS)" }', res: '3 quotes returned in 41s' } },
       { trace: { fn: 'compliance.check', args: '{ factories: [F-218, F-097, F-341] }', res: 'all audits current · F-341 test report due renewal' }, sys: true },
-      { who: 'us', name: 'GRANT AGENT', html: 'Three options from our AW27 studio range, costed against approved factories:<table><tr><th>OPTION</th><th>FOB</th><th>MOQ</th><th>EX-FACTORY</th></tr><tr><td>A · Magnetic flap</td><td class="pick">£8.20</td><td>1,500</td><td>Wk 26</td></tr><tr><td>B · Zip top</td><td>£8.65</td><td>2,000</td><td>Wk 25</td></tr><tr><td>C · Woven trim</td><td>£9.40</td><td>1,200</td><td>Wk 27</td></tr></table><div style="margin-top:10px">Option A hits target with GRS recycled PU and lands Felixstowe week 31. Samples can ship in 9 days. Shall I hold capacity?' },
-      { who: 'them', name: 'BUYING AGENT · UK HIGH STREET RETAILER', text: 'Option A. Can you do £7.95 at 3,000 across 4 colours?' },
-      { trace: { fn: 'negotiate', args: '{ factory: "F-218", target: 7.95, qty: 3000, colours: 4 }', res: 'counter £8.05 if colours consolidate to one PU base' } },
-      { trace: { fn: 'escalate_to_human', args: '{ to: "account manager", reason: "margin below floor at £7.95" }', res: 'approved £8.05 by J. (Grant) in 3 min' }, sys: true },
-      { who: 'us', name: 'GRANT AGENT', text: '£8.05 FOB at 3,000 units, 4 colours on a single PU base, approved by your Grant account manager. Samples dispatch 11 June. I have reserved line capacity at the factory for 72 hours.' }
+      { who: 'us', name: 'GRANT AGENT', html: 'Three options from our SS27 studio range, costed against approved factories:<table><tr><th>OPTION</th><th>FOB</th><th>MOQ</th><th>EX-FACTORY</th></tr><tr><td>A · Two-way zip</td><td class="pick">£3.28</td><td>3,000</td><td>Wk 22</td></tr><tr><td>B · Reflective panel</td><td>£3.55</td><td>3,000</td><td>Wk 22</td></tr><tr><td>C · Mesh pocket</td><td>£3.70</td><td>2,500</td><td>Wk 23</td></tr></table><div style="margin-top:10px">Option A hits target in GRS recycled ripstop and lands in your DC week 27. Samples can ship in 9 days. Shall I hold capacity?' },
+      { who: 'them', name: 'BUYING AGENT · UK SPORTS FASHION RETAILER', text: 'Option A with the reflective trim from B. Can you do £3.30 at 10,000 across 4 colours?' },
+      { trace: { fn: 'negotiate', args: '{ factory: "F-218", target: 3.30, qty: 10000, colours: 4 }', res: 'counter £3.38 with reflective tape on 2 panels' } },
+      { trace: { fn: 'escalate_to_human', args: '{ to: "account manager", reason: "margin below floor at £3.30" }', res: 'approved £3.36 by account manager in 3 min' }, sys: true },
+      { who: 'us', name: 'GRANT AGENT', text: '£3.36 FOB at 10,000 units, 4 colours, reflective trim on 2 panels, approved by your Grant account manager. Samples dispatch 11 June. I have reserved line capacity at the factory for 72 hours.' }
     ]
   },
   factory: {
     title: 'GRANT AGENT ↔ FACTORY AGENTS',
     steps: [
-      { who: 'us', name: 'GRANT AGENT', text: 'RFQ GI-AW27-F022: women\'s knit trainer, EVA sole, recycled upper. 6,000 pairs, sizes 3 to 8, 2 colours. Quote FOB HK, MOQ, lead time and capacity for June to August.' },
-      { trace: { fn: 'find_seller', args: '{ category: "footwear", capability: "knit upper", audit: "current" }', res: '5 factory agents matched across CN, VN' } },
-      { trace: { fn: 'request_quote × 5', args: '{ rfq: "GI-AW27-F022", tech_pack: "attached" }', res: 'broadcast to 5 factory agents' } },
-      { who: 'them', name: 'FACTORY AGENT · DONGGUAN', text: 'US$9.80 FOB, MOQ 1,200 per colour, 55 days after sample approval. Capacity confirmed for July.' },
-      { who: 'them', name: 'FACTORY AGENT · HO CHI MINH CITY', text: 'US$10.40 FOB, MOQ 3,000, 60 days. Duty advantage into UK under the UK–Vietnam FTA.' },
+      { who: 'us', name: 'GRANT AGENT', text: 'RFQ GI-SS27-F022: moulded EVA slider with printed strap. 24,000 pairs, sizes 3 to 12, 3 colours. Quote FOB HK, MOQ, lead time and capacity for June to August.' },
+      { trace: { fn: 'find_seller', args: '{ category: "footwear", capability: "EVA moulding", audit: "current" }', res: '5 factory agents matched across CN, VN' } },
+      { trace: { fn: 'request_quote × 5', args: '{ rfq: "GI-SS27-F022", tech_pack: "attached" }', res: 'broadcast to 5 factory agents' } },
+      { who: 'them', name: 'FACTORY AGENT · DONGGUAN', text: 'US$2.10 FOB, MOQ 3,000 per colour, 45 days after sample approval. Capacity confirmed for July.' },
+      { who: 'them', name: 'FACTORY AGENT · HO CHI MINH CITY', text: 'US$2.35 FOB, MOQ 6,000, 50 days. Duty advantage into UK under the UK–Vietnam FTA.' },
       { trace: { fn: 'landed_cost.compare', args: '{ quotes: 5, destination: "GB", incoterm: "FOB" }', res: 'VN lands 6% cheaper after duty despite higher FOB' } },
-      { trace: { fn: 'counter_quote', args: '{ factory: "VN-112", price: 10.10, qty: 6000 }', res: 'accepted at US$10.15' } },
-      { who: 'us', name: 'GRANT AGENT', html: 'Summary for the merchandiser:<table><tr><th>FACTORY</th><th>FOB</th><th>LANDED UK</th><th>LEAD</th></tr><tr><td>Ho Chi Minh City</td><td>$10.15</td><td class="pick">$11.92</td><td>60d</td></tr><tr><td>Dongguan</td><td>$9.80</td><td>$12.71</td><td>55d</td></tr></table><div style="margin-top:10px">Recommend Vietnam on landed cost. Awaiting your approval to issue the sample order.</div>' }
+      { trace: { fn: 'counter_quote', args: '{ factory: "VN-112", price: 2.25, qty: 24000 }', res: 'accepted at US$2.28' } },
+      { who: 'us', name: 'GRANT AGENT', html: 'Summary for the merchandiser:<table><tr><th>FACTORY</th><th>FOB</th><th>LANDED UK</th><th>LEAD</th></tr><tr><td>Ho Chi Minh City</td><td>$2.28</td><td class="pick">$2.71</td><td>50d</td></tr><tr><td>Dongguan</td><td>$2.10</td><td>$2.88</td><td>45d</td></tr></table><div style="margin-top:10px">Recommend Vietnam on landed cost. Awaiting your approval to issue the sample order.</div>' }
     ]
   },
   status: {
     title: 'BUYER AGENT ↔ GRANT AGENT · 02:14 GMT',
     steps: [
-      { who: 'them', name: 'BUYING AGENT · UK BRAND', text: 'Status on PO 48812 and 48813? Our planning run needs confirmed in-store dates.' },
+      { who: 'them', name: 'BUYING AGENT · UK BRAND', text: 'Status on PO 48812 and 48813? The back-to-school drop goes live 14 August and our planning run needs confirmed DC dates.' },
       { trace: { fn: 'orders.get', args: '{ po: ["48812", "48813"] }', res: '2 orders · 9 styles · 21,400 units' } },
       { trace: { fn: 'factory.milestones', args: '{ po: "48812" }', res: 'cutting done · sewing 74% · inline QC passed' } },
       { trace: { fn: 'factory.milestones', args: '{ po: "48813" }', res: 'trim delay 4 days · recovery plan from factory' }, sys: true },
