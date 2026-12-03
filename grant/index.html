@@ -92,7 +92,7 @@ nav.top .wrap { display: flex; align-items: center; justify-content: space-betwe
 @media (max-width: 960px) { .navlinks { display: none; } }
 
 /* hero */
-.hero { padding: 88px 0 140px; position: relative; overflow: hidden; }
+.hero { padding: 88px 0 160px; position: relative; overflow: hidden; }
 .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 64px; align-items: center; }
 .hero h1 { font-size: clamp(48px, 7.2vw, 104px); margin: 26px 0 30px; }
 .hero .lede { margin-bottom: 40px; }
@@ -105,8 +105,14 @@ nav.top .wrap { display: flex; align-items: center; justify-content: space-betwe
 .pack { background: var(--paper-hi); border: 1px solid var(--line); border-radius: 18px; padding: 26px; position: relative; box-shadow: 0 30px 80px -40px rgba(40,30,10,.35); }
 .pack-head { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 11px; color: var(--stone); letter-spacing: .06em; border-bottom: 1px dashed var(--line); padding-bottom: 14px; }
 .pack-head b { color: var(--ink); font-weight: 500; }
-.pack-body { display: grid; grid-template-columns: 1fr 150px; gap: 18px; padding: 18px 0; }
-.pack-art { background: repeating-linear-gradient(0deg, transparent 0 23px, rgba(133,125,111,.12) 23px 24px), repeating-linear-gradient(90deg, transparent 0 23px, rgba(133,125,111,.12) 23px 24px); border-radius: 10px; aspect-ratio: 1.15; position: relative; }
+.pack-body { padding: 16px 0 18px; }
+.pack-art img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; }
+.legend { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 18px; margin: 16px 0 14px; font-size: 11.5px; color: var(--ink-2); }
+.legend li { display: flex; gap: 8px; align-items: baseline; line-height: 1.35; }
+.legend b { flex: none; width: 17px; height: 17px; border: 1px solid var(--cinnabar); color: var(--cinnabar); border-radius: 50%; font: 600 9.5px var(--mono); display: grid; place-items: center; }
+.pack-meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; font-size: 12px; border-top: 1px dashed var(--line); padding-top: 12px; }
+.pack-meta small { display: block; font-family: var(--mono); font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--stone); }
+.pack-art { background: #fff; border: 1px solid var(--bone); border-radius: 6px; aspect-ratio: 640/450; position: relative; padding: 6px; }
 .pack-art svg { width: 100%; height: 100%; }
 .draw path, .draw line, .draw rect, .draw circle, .draw ellipse { stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 3.2s ease forwards; }
 @keyframes draw { to { stroke-dashoffset: 0; } }
@@ -122,11 +128,11 @@ nav.top .wrap { display: flex; align-items: center; justify-content: space-betwe
 .stage.live .bar::after { content: ''; position: absolute; inset: 0; width: 60%; background: var(--cinnabar); animation: pulse 2.4s ease-in-out infinite; }
 .stage.live { color: var(--cinnabar); }
 @keyframes pulse { 0%,100% { width: 30%; } 50% { width: 85%; } }
-.float-msg { position: absolute; left: -38px; bottom: -96px; background: var(--night); color: var(--night-text); border-radius: 14px; padding: 14px 16px; width: 290px; font-size: 13px; box-shadow: 0 24px 50px -20px rgba(0,0,0,.5); animation: rise 1s 1.4s both; }
+.float-msg { position: absolute; left: -38px; bottom: -104px; background: var(--night); color: var(--night-text); border-radius: 14px; padding: 14px 16px; width: 290px; font-size: 13px; box-shadow: 0 24px 50px -20px rgba(0,0,0,.5); animation: rise 1s 1.4s both; }
 .float-msg .who { font-family: var(--mono); font-size: 10px; color: #ff9a6b; letter-spacing: .08em; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }
 .float-msg .who::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: #5fd39a; box-shadow: 0 0 0 3px rgba(95,211,154,.18); }
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-@media (max-width: 640px) { .pack-body { grid-template-columns: 1fr; } .float-msg { position: relative; left: 0; bottom: 0; margin-top: 16px; width: auto; } }
+@media (max-width: 640px) { .legend { grid-template-columns: 1fr; } .float-msg { position: relative; left: 0; bottom: 0; margin-top: 16px; width: auto; } }
 
 /* stats */
 .stats { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 0; }
@@ -152,7 +158,9 @@ nav.top .wrap { display: flex; align-items: center; justify-content: space-betwe
 .cat { background: var(--paper-hi); padding: 28px 26px 30px; transition: background .3s; position: relative; }
 .cat:hover { background: #fff; }
 .cat .num { font-family: var(--mono); font-size: 11px; color: var(--stone); }
-.cat svg { width: 100%; height: 170px; margin: 18px 0 22px; }
+.flat { background: #fff; border: 1px solid var(--bone); border-radius: 6px; height: 220px; margin: 16px 0 22px; padding: 12px; display: flex; }
+.flat img { width: 100%; height: 100%; min-height: 0; object-fit: contain; transition: transform .4s; }
+.cat:hover .flat img { transform: scale(1.04); }
 .cat svg * { transition: stroke .3s; }
 .cat:hover svg .accent { stroke: var(--cinnabar); }
 .cat h3 { font-size: 30px; margin-bottom: 10px; }
@@ -371,32 +379,20 @@ h3, .studio-list h4, .hubrow h4, .benefit h4, .resp-card h4 { font-weight: 700 !
     <div class="pack">
       <div class="pack-head"><span>TECH PACK · <b>GI-SS27-B014</b></span><span>REV 03</span></div>
       <div class="pack-body">
-        <div class="pack-art">
-          <svg viewBox="0 0 300 260" fill="none" stroke="#0c0c0c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" class="draw">
-            <path d="M58 150 Q50 108 92 96 L208 96 Q250 108 242 150 Q236 202 190 212 L110 212 Q64 202 58 150 Z"/>
-            <path d="M66 124 Q150 100 234 124" stroke-dasharray="3 4"/>
-            <path d="M70 130 Q150 108 230 130"/>
-            <circle cx="226" cy="130" r="4" stroke="#ff4d00"/>
-            <path d="M92 160 Q150 146 208 160 L200 196 Q150 206 100 196 Z"/>
-            <path d="M98 168 Q150 156 202 168" stroke-dasharray="3 4"/>
-            <path d="M62 128 Q30 54 150 36 Q270 54 238 128"/>
-            <rect x="140" y="29" width="20" height="14" rx="2" stroke="#ff4d00"/>
-            <path d="M120 180 L180 180" stroke="#ff4d00"/>
-            <line x1="50" y1="244" x2="250" y2="244" stroke="#ff4d00" stroke-width="1"/>
-            <line x1="50" y1="238" x2="50" y2="250" stroke="#ff4d00" stroke-width="1"/>
-            <line x1="250" y1="238" x2="250" y2="250" stroke="#ff4d00" stroke-width="1"/>
-            <line x1="270" y1="96" x2="270" y2="212" stroke="#ff4d00" stroke-width="1"/>
-            <line x1="264" y1="96" x2="276" y2="96" stroke="#ff4d00" stroke-width="1"/>
-            <line x1="264" y1="212" x2="276" y2="212" stroke="#ff4d00" stroke-width="1"/>
-          </svg>
-          <span style="position:absolute;left:50%;bottom:4px;transform:translateX(-50%);font-family:var(--mono);font-size:9.5px;color:var(--cinnabar)">W 30 CM</span>
-          <span style="position:absolute;right:2px;top:52%;font-family:var(--mono);font-size:9.5px;color:var(--cinnabar);writing-mode:vertical-rl">H 18 CM</span>
-        </div>
-        <div class="specs">
-          <div><small>Style</small>Sling bag, two-way zip, reflective trim</div>
-          <div><small>Material</small>Recycled ripstop, GRS certified</div>
+        <div class="pack-art"><img src="flats/sling.svg" alt="Technical flat of a sling bag, front view, with numbered construction callouts" width="640" height="450"></div>
+        <ol class="legend">
+          <li><b>1</b>#5 two-way coil zip, rubber pullers</li>
+          <li><b>2</b>Recycled 210D ripstop, PU coated</li>
+          <li><b>3</b>15mm reflective tape, double stitched</li>
+          <li><b>4</b>Bound edge, 20mm binding</li>
+          <li><b>5</b>Strap tab, box-X bartack</li>
+          <li><b>6</b>25mm webbing, SR buckle, ladder lock</li>
+          <li><b>7</b>Front pocket, #3 coil zip</li>
+          <li><b>8</b>Woven label, 4-side stitched</li>
+        </ol>
+        <div class="pack-meta">
           <div><small>Colourways</small><span class="swatches"><i style="background:#0c0c0c"></i><i style="background:#ff4d00"></i><i style="background:#9a9c9e"></i><i style="background:#3f4a3a"></i></span></div>
-          <div><small>Order</small>10,000 units · 4 colours</div>
+          <div><small>Order</small>10,000 units</div>
           <div><small>Delivery</small>UK DC · Wk 28</div>
         </div>
       </div>
@@ -446,55 +442,28 @@ h3, .studio-list h4, .hubrow h4, .benefit h4, .resp-card h4 { font-weight: 700 !
     <div class="cats reveal">
       <article class="cat">
         <span class="num">01</span>
-        <svg viewBox="0 0 200 170" fill="none" stroke="#0c0c0c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M40 110 Q40 56 100 52 Q160 56 160 110 Z"/>
-          <path d="M100 52 L100 110 M70 60 Q78 84 76 110 M130 60 Q122 84 124 110" stroke-dasharray="3 4"/>
-          <path class="accent" d="M40 110 Q100 100 160 110 Q186 114 192 126 Q140 118 100 120 Q60 120 40 110 Z"/>
-          <circle cx="100" cy="50" r="3"/>
-          <path class="accent" d="M18 150 Q40 140 62 150 T106 150" />
-          <rect x="128" y="138" width="44" height="22" rx="4"/><circle cx="150" cy="149" r="4" class="accent"/>
-        </svg>
+        <div class="flat"><img src="flats/cap.svg" alt="Technical flat of a six-panel cap, side view" loading="lazy"></div>
         <h3>Accessories</h3>
         <p>Caps, beanies, bucket hats, gloves, snoods and socks. The add-ons that lift basket value at the till.</p>
         <div class="tags"><span>Caps</span><span>Beanies</span><span>Bucket hats</span><span>Cold weather</span></div>
       </article>
       <article class="cat">
         <span class="num">02</span>
-        <svg viewBox="0 0 200 170" fill="none" stroke="#0c0c0c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M62 52 Q62 30 100 28 Q138 30 138 52 L146 150 Q146 158 138 158 L62 158 Q54 158 54 150 Z"/>
-          <path d="M88 28 Q100 14 112 28"/>
-          <path d="M66 64 Q100 52 134 64" stroke-dasharray="3 4"/>
-          <path class="accent" d="M70 98 L130 98 L134 148 L66 148 Z"/>
-          <path class="accent" d="M72 110 L128 110"/>
-          <path d="M54 70 Q36 96 42 140 M146 70 Q164 96 158 140"/>
-          <circle cx="124" cy="110" r="2.5"/>
-        </svg>
+        <div class="flat"><img src="flats/backpack.svg" alt="Technical flat of a backpack, front view" loading="lazy"></div>
         <h3>Bags</h3>
         <p>Backpacks, sling and cross-body bags, holdalls and gym bags in ripstop, nylon, PU and recycled technical fabrics.</p>
         <div class="tags"><span>Backpacks</span><span>Sling bags</span><span>Holdalls</span><span>Kids</span></div>
       </article>
       <article class="cat">
         <span class="num">03</span>
-        <svg viewBox="0 0 200 170" fill="none" stroke="#0c0c0c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M22 118 L22 100 Q24 88 38 84 L72 74 Q86 56 100 54 L116 54 Q122 70 138 78 L164 88 Q182 94 182 108 L182 118 Q182 126 172 126 L32 126 Q22 126 22 118 Z"/>
-          <path class="accent" d="M22 112 L182 112"/>
-          <path d="M84 70 L96 80 M92 64 L104 74 M100 58 L112 68" class="accent"/>
-          <path d="M26 104 Q60 96 100 98 Q140 100 178 104" stroke-dasharray="3 4"/>
-          <path d="M100 54 Q96 40 108 38 L118 40 Q122 46 116 54"/>
-        </svg>
+        <div class="flat"><img src="flats/trainer.svg" alt="Technical flat of a trainer, lateral view" loading="lazy"></div>
         <h3>Footwear</h3>
         <p>Trainers, sliders, sandals and slippers. Lasts, soles and moulds developed with specialist footwear factories.</p>
         <div class="tags"><span>Trainers</span><span>Sliders</span><span>Sandals</span><span>Slippers</span></div>
       </article>
       <article class="cat">
         <span class="num">04</span>
-        <svg viewBox="0 0 200 170" fill="none" stroke="#0c0c0c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M76 30 L52 38 L28 70 L44 84 L58 72 L58 158 L142 158 L142 72 L156 84 L172 70 L148 38 L124 30"/>
-          <path d="M76 30 Q70 6 100 6 Q130 6 124 30 Q116 46 100 46 Q84 46 76 30 Z"/>
-          <path class="accent" d="M94 46 L92 64 M106 46 L108 64"/>
-          <path class="accent" d="M70 112 L130 112 L138 142 L62 142 Z"/>
-          <path d="M58 150 L142 150 M28 70 L44 84" stroke-dasharray="3 4"/>
-        </svg>
+        <div class="flat"><img src="flats/hoodie.svg" alt="Technical flat of a hoodie, front view" loading="lazy"></div>
         <h3>Apparel</h3>
         <p>Hoodies, fleece, track tops, joggers and puffers. Fit, fabric and print development handled by our own technical team.</p>
         <div class="tags"><span>Fleece</span><span>Tracksuits</span><span>Outerwear</span><span>Graphics</span></div>
